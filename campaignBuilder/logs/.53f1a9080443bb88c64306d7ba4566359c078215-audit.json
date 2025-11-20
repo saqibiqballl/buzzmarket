@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\mediadir\\market-radar-backend\\campaignBuilder\\logs\\.53f1a9080443bb88c64306d7ba4566359c078215-audit.json",
+    "files": [
+        {
+            "date": 1758551401856,
+            "name": "D:\\mediadir\\market-radar-backend\\campaignBuilder\\logs\\resource_do_search_space-2025-09-22.log",
+            "hash": "d9e5d3d665d4abb01b64f5e4a002745ea92c57290f5e850375d093cf56ebde2c"
+        }
+    ],
+    "hashType": "sha256"
+}

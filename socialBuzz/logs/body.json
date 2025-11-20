@@ -1,0 +1,1042 @@
+{
+  "_maxResultsWhenFetchLast": 100,
+  "_realData": {
+    "data": [
+      {
+        "id": "1927653634600214946",
+        "attachments": {
+          "media_keys": [
+            "3_1927653631257395200"
+          ]
+        },
+        "entities": {
+          "urls": [
+            {
+              "start": 214,
+              "end": 237,
+              "url": "https://t.co/pY5Npj9fka",
+              "expanded_url": "https://bloom.bg/44XPku6",
+              "display_url": "bloom.bg/44XPku6",
+              "images": [
+                {
+                  "url": "https://pbs.twimg.com/news_img/1927653636055724032/mnX3lvwP?format=jpg&name=orig",
+                  "width": 1200,
+                  "height": 630
+                },
+                {
+                  "url": "https://pbs.twimg.com/news_img/1927653636055724032/mnX3lvwP?format=jpg&name=150x150",
+                  "width": 150,
+                  "height": 150
+                }
+              ],
+              "status": 200,
+              "title": "Bloomberg Agriculture Outlook 2025",
+              "description": "Register for Bloomberg Agriculture Outlook 2025",
+              "unwound_url": "https://onlinexperiences.com/scripts/Server.nxp?LASCmd=AI:4;F:QS!10100&ShowUUID=2D6B5452-D0A2-4E11-99E5-E784CF27409D&AffiliateData=Boost&utm_source=boost&utm_medium=orgsoc&utm_campaign=boost&utm_content=post_boost&tactic=835937&cpostid=6836d2f600c1ec2a045765de&user_id=66056907e7a1f70c23f62c58&asset_id=ADVOCACY_205_6835ebc4d1fd407e762a5309&post_id=17145014580&sn_type=TWITTER"
+            },
+            {
+              "start": 275,
+              "end": 298,
+              "url": "https://t.co/dap84pJh96",
+              "expanded_url": "https://x.com/FelippeVelloso/status/1927653634600214946/photo/1",
+              "display_url": "pic.x.com/dap84pJh96",
+              "media_key": "3_1927653631257395200"
+            }
+          ],
+          "annotations": [
+            {
+              "start": 41,
+              "end": 51,
+              "probability": 0.4197,
+              "type": "Other",
+              "normalized_text": "Planalytics"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 5,
+              "end": 15,
+              "username": "Bloomberg",
+              "id": "104237736"
+            }
+          ],
+          "hashtags": [
+            {
+              "start": 239,
+              "end": 252,
+              "tag": "corporations"
+            },
+            {
+              "start": 253,
+              "end": 265,
+              "tag": "agriculture"
+            },
+            {
+              "start": 266,
+              "end": 274,
+              "tag": "tariffs"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927653634600214946"
+        ],
+        "author_id": "270460626",
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 14
+        },
+        "created_at": "2025-05-28T09:10:15.000Z",
+        "text": "Join @Bloomberg Agriculture Analysts and Planalytics on June 17 to review the upcoming growing season and possible harvest yields as the economy continues to adjust to inflation and tariff impact. \n\nRegister here: https://t.co/pY5Npj9fka\n\n#corporations #agriculture #tariffs https://t.co/dap84pJh96"
+      },
+      {
+        "id": "1927651882899534039",
+        "edit_history_tweet_ids": [
+          "1927651882899534039"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 58,
+              "end": 59,
+              "probability": 0.5153,
+              "type": "Organization",
+              "normalized_text": "AI"
+            },
+            {
+              "start": 73,
+              "end": 76,
+              "probability": 0.5332,
+              "type": "Organization",
+              "normalized_text": "DMTR"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 11,
+              "username": "tagwireyih",
+              "id": "422511801"
+            },
+            {
+              "start": 12,
+              "end": 24,
+              "username": "dimitratech",
+              "id": "1374764747690807304"
+            }
+          ],
+          "cashtags": [
+            {
+              "start": 72,
+              "end": 77,
+              "tag": "DMTR"
+            }
+          ]
+        },
+        "author_id": "1499174091462483969",
+        "public_metrics": {
+          "retweet_count": 2,
+          "reply_count": 0,
+          "like_count": 4,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1927608253707403463"
+          }
+        ],
+        "created_at": "2025-05-28T09:03:17.000Z",
+        "text": "@tagwireyih @dimitratech every small farmer had access to AI insights\n\n $DMTR is literally \n agriculture 2.0 🌾📊"
+      },
+      {
+        "id": "1927648338960114019",
+        "edit_history_tweet_ids": [
+          "1927648338960114019"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 96,
+              "end": 97,
+              "probability": 0.6177,
+              "type": "Organization",
+              "normalized_text": "AI"
+            }
+          ]
+        },
+        "author_id": "1920042409829761024",
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 0
+        },
+        "created_at": "2025-05-28T08:49:12.000Z",
+        "text": "New venture capital firms are pouring money into sustainable agriculture startups that leverage AI and machine learning to optimize crop yields"
+      },
+      {
+        "id": "1927646023217824078",
+        "edit_history_tweet_ids": [
+          "1927646023217824078"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 37,
+              "end": 40,
+              "probability": 0.5169,
+              "type": "Organization",
+              "normalized_text": "Fogo"
+            },
+            {
+              "start": 216,
+              "end": 224,
+              "probability": 0.4414,
+              "type": "Other",
+              "normalized_text": "FogoChain"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 10,
+              "username": "FogoChain",
+              "id": "1780162170333831168"
+            },
+            {
+              "start": 11,
+              "end": 23,
+              "username": "PythNetwork",
+              "id": "1376553581508059144"
+            },
+            {
+              "start": 24,
+              "end": 36,
+              "username": "infinex_app",
+              "id": "1900046664033067011"
+            },
+            {
+              "start": 192,
+              "end": 202,
+              "username": "FogoChain",
+              "id": "1780162170333831168"
+            }
+          ],
+          "hashtags": [
+            {
+              "start": 203,
+              "end": 214,
+              "tag": "FogoFlames"
+            },
+            {
+              "start": 215,
+              "end": 225,
+              "tag": "FogoChain"
+            }
+          ]
+        },
+        "author_id": "2723389745",
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1915420469580153122"
+          }
+        ],
+        "created_at": "2025-05-28T08:40:00.000Z",
+        "text": "@FogoChain @PythNetwork @infinex_app Fogo’s edge AI solutions for agriculture monitor soil health and crop growth, helping farmers adopt precision agriculture practices and reduce water usage.@FogoChain #FogoFlames #FogoChain"
+      },
+      {
+        "id": "1927646004649636154",
+        "attachments": {
+          "media_keys": [
+            "3_1927645750365745152"
+          ]
+        },
+        "entities": {
+          "urls": [
+            {
+              "start": 199,
+              "end": 222,
+              "url": "https://t.co/7IHiCOqaB4",
+              "expanded_url": "https://www.thehindubusinessline.com/info-tech/india-plays-pivotal-role-in-lenovos-global-ai-strategy-venkataraghavan-lenovo-india/article69620217.ece",
+              "display_url": "thehindubusinessline.com/info-tech/indi…",
+              "status": 200,
+              "title": "‘India plays pivotal role in Lenovo’s global AI strategy’: Venkataraghavan, Lenovo India",
+              "description": "Lenovo's AI strategy in India focuses on R&D and market growth, driving adoption of AI PCs across sectors.",
+              "unwound_url": "https://www.thehindubusinessline.com/info-tech/india-plays-pivotal-role-in-lenovos-global-ai-strategy-venkataraghavan-lenovo-india/article69620217.ece"
+            },
+            {
+              "start": 223,
+              "end": 246,
+              "url": "https://t.co/HgGD0dyob7",
+              "expanded_url": "https://x.com/Gr1dwave/status/1927646004649636154/photo/1",
+              "display_url": "pic.x.com/HgGD0dyob7",
+              "media_key": "3_1927645750365745152"
+            }
+          ],
+          "annotations": [
+            {
+              "start": 0,
+              "end": 5,
+              "probability": 0.5939,
+              "type": "Organization",
+              "normalized_text": "Lenovo"
+            },
+            {
+              "start": 26,
+              "end": 27,
+              "probability": 0.9042,
+              "type": "Organization",
+              "normalized_text": "AI"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927646004649636154"
+        ],
+        "author_id": "1734328396035784704",
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 9
+        },
+        "created_at": "2025-05-28T08:39:56.000Z",
+        "text": "Lenovo is revolutionizing AI with a full-stack solution, empowering sectors like agriculture and banking with customized, budget-friendly, and scalable innovations tailored for real-world impacts.   https://t.co/7IHiCOqaB4 https://t.co/HgGD0dyob7"
+      },
+      {
+        "id": "1927645925155221740",
+        "entities": {
+          "urls": [
+            {
+              "start": 237,
+              "end": 260,
+              "url": "https://t.co/TO1mCz6GOd",
+              "expanded_url": "https://signalprocessingsociety.org/blog/ieee-jstsp-special-series-artificial-intelligence-smart-agriculture",
+              "display_url": "signalprocessingsociety.org/blog/ieee-jsts…",
+              "status": 200,
+              "title": "IEEE JSTSP Special Series on Artificial Intelligence for Smart",
+              "description": "Manuscript Due: 15 June 2025 Publication Date: January 2026",
+              "unwound_url": "https://signalprocessingsociety.org/blog/ieee-jstsp-special-series-artificial-intelligence-smart-agriculture"
+            }
+          ],
+          "annotations": [
+            {
+              "start": 22,
+              "end": 26,
+              "probability": 0.4182,
+              "type": "Other",
+              "normalized_text": "JSTSP"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927645925155221740"
+        ],
+        "author_id": "1927399244748500994",
+        "public_metrics": {
+          "retweet_count": 1,
+          "reply_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 4
+        },
+        "created_at": "2025-05-28T08:39:37.000Z",
+        "text": "Call for Papers: IEEE JSTSP Special Issue on “Artificial Intelligence for Smart Agriculture”—showcasing innovative AI and signal processing applications in agriculture.\nSubmission deadline: June 15, 2025. Join us and submit your work! 😃\nhttps://t.co/TO1mCz6GOd"
+      },
+      {
+        "id": "1927645645525148055",
+        "entities": {
+          "urls": [
+            {
+              "start": 282,
+              "end": 305,
+              "url": "https://t.co/GXBJrJXHAi",
+              "expanded_url": "https://twitter.com/dimitratech/status/1927412518374318208",
+              "display_url": "x.com/dimitratech/st…"
+            }
+          ],
+          "annotations": [
+            {
+              "start": 38,
+              "end": 42,
+              "probability": 0.5689,
+              "type": "Place",
+              "normalized_text": "LATAM"
+            },
+            {
+              "start": 48,
+              "end": 51,
+              "probability": 0.578,
+              "type": "Organization",
+              "normalized_text": "DMTR"
+            },
+            {
+              "start": 111,
+              "end": 119,
+              "probability": 0.473,
+              "type": "Other",
+              "normalized_text": "Exporters"
+            },
+            {
+              "start": 275,
+              "end": 276,
+              "probability": 0.6924,
+              "type": "Organization",
+              "normalized_text": "AI"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 80,
+              "end": 92,
+              "username": "dimitratech",
+              "id": "1374764747690807304"
+            }
+          ],
+          "cashtags": [
+            {
+              "start": 47,
+              "end": 52,
+              "tag": "DMTR"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927645645525148055"
+        ],
+        "author_id": "1392806058456928260",
+        "public_metrics": {
+          "retweet_count": 6,
+          "reply_count": 3,
+          "like_count": 52,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 1096
+        },
+        "referenced_tweets": [
+          {
+            "type": "quoted",
+            "id": "1927412518374318208"
+          }
+        ],
+        "created_at": "2025-05-28T08:38:30.000Z",
+        "text": "Major Step for Digital Agriculture in LATAM! - $DMTR !!\n\nThis Thursday, May 29, @DimitraTech and the Circle of Exporters are kicking off a strategic alliance to transform how Mexican farmers connect to global markets. 🌽\n\nThe virtual event will spotlight how blockchain &amp; AI can https://t.co/GXBJrJXHAi"
+      },
+      {
+        "id": "1927642611940049160",
+        "attachments": {
+          "media_keys": [
+            "3_1927641693693562880",
+            "3_1927641693655797760",
+            "3_1927641693651644416"
+          ]
+        },
+        "entities": {
+          "urls": [
+            {
+              "start": 381,
+              "end": 404,
+              "url": "https://t.co/3J6xArAmoQ",
+              "expanded_url": "https://x.com/FAOeagriculture/status/1927642611940049160/photo/1",
+              "display_url": "pic.x.com/3J6xArAmoQ",
+              "media_key": "3_1927641693693562880"
+            },
+            {
+              "start": 381,
+              "end": 404,
+              "url": "https://t.co/3J6xArAmoQ",
+              "expanded_url": "https://x.com/FAOeagriculture/status/1927642611940049160/photo/1",
+              "display_url": "pic.x.com/3J6xArAmoQ",
+              "media_key": "3_1927641693655797760"
+            },
+            {
+              "start": 381,
+              "end": 404,
+              "url": "https://t.co/3J6xArAmoQ",
+              "expanded_url": "https://x.com/FAOeagriculture/status/1927642611940049160/photo/1",
+              "display_url": "pic.x.com/3J6xArAmoQ",
+              "media_key": "3_1927641693651644416"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 12,
+              "username": "FAO4Members",
+              "id": "21204793"
+            },
+            {
+              "start": 13,
+              "end": 28,
+              "username": "FAOAsiaPacific",
+              "id": "2446436852"
+            },
+            {
+              "start": 29,
+              "end": 42,
+              "username": "PinduoduoInc",
+              "id": "1199234756908445696"
+            },
+            {
+              "start": 43,
+              "end": 47,
+              "username": "FAO",
+              "id": "19649135"
+            },
+            {
+              "start": 48,
+              "end": 59,
+              "username": "FAOclimate",
+              "id": "146620155"
+            },
+            {
+              "start": 60,
+              "end": 72,
+              "username": "MartinVncnt",
+              "id": "42338767"
+            },
+            {
+              "start": 73,
+              "end": 86,
+              "username": "zemjodelecot",
+              "id": "739735368258490368"
+            },
+            {
+              "start": 87,
+              "end": 101,
+              "username": "FAOInnovation",
+              "id": "1440698543275053064"
+            },
+            {
+              "start": 324,
+              "end": 328,
+              "username": "FAO",
+              "id": "19649135"
+            },
+            {
+              "start": 329,
+              "end": 339,
+              "username": "ZJU_China",
+              "id": "851622726217342977"
+            },
+            {
+              "start": 340,
+              "end": 353,
+              "username": "PinduoduoInc",
+              "id": "1199234756908445696"
+            }
+          ],
+          "hashtags": [
+            {
+              "start": 252,
+              "end": 255,
+              "tag": "AI"
+            },
+            {
+              "start": 354,
+              "end": 367,
+              "tag": "AgInnovation"
+            },
+            {
+              "start": 368,
+              "end": 378,
+              "tag": "YouthInAg"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927642611940049160"
+        ],
+        "author_id": "18760893",
+        "public_metrics": {
+          "retweet_count": 7,
+          "reply_count": 2,
+          "like_count": 8,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1105
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1927334021501014299"
+          }
+        ],
+        "created_at": "2025-05-28T08:26:27.000Z",
+        "text": "@FAO4Members @FAOAsiaPacific @PinduoduoInc @FAO @FAOclimate @MartinVncnt @zemjodelecot @FAOInnovation From drones to data...&amp; now, the agricultural brain!🌐🌽\n\nAt Top Cloud-Agri Technology, our Bootcamp participants explored how smart hardware, IoT, #AI &amp; big data are transforming agriculture across 30,000+ farms.🤖🍉🌾@FAO @ZJU_China @PinduoduoInc #AgInnovation #YouthInAg⬇️ https://t.co/3J6xArAmoQ"
+      },
+      {
+        "id": "1927642285535047961",
+        "attachments": {
+          "media_keys": [
+            "3_1927642280900386816"
+          ]
+        },
+        "entities": {
+          "urls": [
+            {
+              "start": 175,
+              "end": 198,
+              "url": "https://t.co/rvrqebgErQ",
+              "expanded_url": "https://x.com/BRoss11777/status/1927642285535047961/photo/1",
+              "display_url": "pic.x.com/rvrqebgErQ",
+              "media_key": "3_1927642280900386816"
+            }
+          ],
+          "annotations": [
+            {
+              "start": 0,
+              "end": 6,
+              "probability": 0.3929,
+              "type": "Place",
+              "normalized_text": "Dimitra"
+            },
+            {
+              "start": 111,
+              "end": 114,
+              "probability": 0.3608,
+              "type": "Other",
+              "normalized_text": "DMTR"
+            }
+          ],
+          "cashtags": [
+            {
+              "start": 110,
+              "end": 115,
+              "tag": "DMTR"
+            }
+          ],
+          "hashtags": [
+            {
+              "start": 38,
+              "end": 41,
+              "tag": "AI"
+            },
+            {
+              "start": 48,
+              "end": 52,
+              "tag": "RWA"
+            }
+          ]
+        },
+        "edit_history_tweet_ids": [
+          "1927642285535047961"
+        ],
+        "author_id": "1628554658359681025",
+        "public_metrics": {
+          "retweet_count": 7,
+          "reply_count": 1,
+          "like_count": 43,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 313
+        },
+        "created_at": "2025-05-28T08:25:09.000Z",
+        "text": "Dimitra 🌱\nAgriculture &amp; Farming x #AI &amp; #RWA \n\nMerging old-school Farming with Blockchain innovation\n\n$DMTR  —  10M ✅\nAgriculture  —  many Trillions ↗️\n\nThink Bigger. https://t.co/rvrqebgErQ"
+      },
+      {
+        "id": "1927641884173689321",
+        "edit_history_tweet_ids": [
+          "1927641884173689321"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "start": 51,
+              "end": 52,
+              "probability": 0.9088,
+              "type": "Organization",
+              "normalized_text": "AI"
+            },
+            {
+              "start": 105,
+              "end": 108,
+              "probability": 0.7137,
+              "type": "Other",
+              "normalized_text": "LLMs"
+            },
+            {
+              "start": 271,
+              "end": 272,
+              "probability": 0.8616,
+              "type": "Organization",
+              "normalized_text": "AI"
+            }
+          ],
+          "mentions": [
+            {
+              "start": 0,
+              "end": 7,
+              "username": "4hp_89",
+              "id": "902512979362680833"
+            },
+            {
+              "start": 8,
+              "end": 19,
+              "username": "motorhueso",
+              "id": "440965212"
+            }
+          ]
+        },
+        "author_id": "1425143297429938177",
+        "public_metrics": {
+          "retweet_count": 0,
+          "reply_count": 0,
+          "like_count": 4,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "type": "replied_to",
+            "id": "1927621413197709766"
+          }
+        ],
+        "created_at": "2025-05-28T08:23:33.000Z",
+        "text": "@4hp_89 @motorhueso It's absolutely here to stay.  AI is a broad industry, but most people only focus on LLMs - which I think won't play as a big a role as people think they will - other than user consumption.\n\nBut there are companies out there doing amazing things with AI for agriculture and"
+      }
+    ],
+    "includes": {
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBmw7UWwAARbCw.jpg",
+          "width": 1080,
+          "media_key": "3_1927653631257395200",
+          "height": 1350,
+          "alt_text": "Bloomberg Agriculture Outlook 2025 webinar"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBfmMtXcAAsAhC.jpg",
+          "width": 1200,
+          "media_key": "3_1927645750365745152",
+          "height": 675
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBb6EbWUAAWoWd.jpg",
+          "width": 2880,
+          "media_key": "3_1927641693693562880",
+          "height": 1617
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBb6ESWEAApkVH.jpg",
+          "width": 4096,
+          "media_key": "3_1927641693655797760",
+          "height": 2349
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBb6ERWsAA1bZM.jpg",
+          "width": 800,
+          "media_key": "3_1927641693651644416",
+          "height": 449
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsBccP8XYAApbaa.jpg",
+          "width": 1024,
+          "media_key": "3_1927642280900386816",
+          "height": 1024
+        }
+      ],
+      "users": [
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1701183067073753088/uOxMfLO3_normal.jpg",
+          "created_at": "2011-03-22T17:20:52.000Z",
+          "username": "FelippeVelloso",
+          "public_metrics": {
+            "followers_count": 165,
+            "following_count": 373,
+            "tweet_count": 1129,
+            "listed_count": 3,
+            "like_count": 605,
+            "media_count": 871
+          },
+          "name": "Felippe Velloso",
+          "id": "270460626",
+          "verified": false,
+          "location": "New York, NY",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1877126272721043456/89wszl9S_normal.jpg",
+          "created_at": "2022-03-03T00:05:50.000Z",
+          "username": "Moriarty_winn",
+          "public_metrics": {
+            "followers_count": 25462,
+            "following_count": 1758,
+            "tweet_count": 8254,
+            "listed_count": 5,
+            "like_count": 5202,
+            "media_count": 243
+          },
+          "name": "Moriarty",
+          "id": "1499174091462483969",
+          "pinned_tweet_id": "1920536165691838618",
+          "verified": false,
+          "location": "Trenches",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1924363633280045056/betRYXDp_normal.jpg",
+          "created_at": "2025-05-07T09:06:09.000Z",
+          "username": "brinley_adJ",
+          "public_metrics": {
+            "followers_count": 4,
+            "following_count": 5,
+            "tweet_count": 79,
+            "listed_count": 0,
+            "like_count": 14,
+            "media_count": 0
+          },
+          "name": "开云开云体育开云体育百家乐爱游戏开云体育乐鱼体育od体育mk体育米兰体育华体会星空体育九游PG电子",
+          "id": "1920042409829761024",
+          "verified": false,
+          "location": "Raleigh",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1929433040452792320/nQBORyJE_normal.jpg",
+          "created_at": "2014-07-24T21:18:55.000Z",
+          "username": "udhqh71387925",
+          "public_metrics": {
+            "followers_count": 58,
+            "following_count": 71,
+            "tweet_count": 224,
+            "listed_count": 0,
+            "like_count": 108,
+            "media_count": 0
+          },
+          "name": "lando🔆",
+          "id": "2723389745",
+          "verified": false,
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1892208833180667904/9kTCRMb0_normal.jpg",
+          "created_at": "2023-12-11T21:44:55.000Z",
+          "username": "Gr1dwave",
+          "public_metrics": {
+            "followers_count": 7,
+            "following_count": 129,
+            "tweet_count": 280,
+            "listed_count": 0,
+            "like_count": 208,
+            "media_count": 120
+          },
+          "name": "Titus Gridwave",
+          "id": "1734328396035784704",
+          "verified": false,
+          "location": "London",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1927645800106164224/BS1Hd5NM_normal.jpg",
+          "created_at": "2025-05-27T16:20:00.000Z",
+          "username": "ieee_jstsp",
+          "public_metrics": {
+            "followers_count": 1,
+            "following_count": 1,
+            "tweet_count": 1,
+            "listed_count": 0,
+            "like_count": 0,
+            "media_count": 0
+          },
+          "name": "IEEE JSTSP",
+          "id": "1927399244748500994",
+          "verified": false,
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1864017291177783297/MOSynAJk_normal.jpg",
+          "created_at": "2021-05-13T11:37:11.000Z",
+          "username": "CryptoHabibi7",
+          "public_metrics": {
+            "followers_count": 6636,
+            "following_count": 864,
+            "tweet_count": 38814,
+            "listed_count": 49,
+            "like_count": 139679,
+            "media_count": 5808
+          },
+          "name": "Crypto Habibi",
+          "id": "1392806058456928260",
+          "pinned_tweet_id": "1928788740484338135",
+          "verified": false,
+          "location": "Crypto Land ",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/992338738347954176/AHTH1bwo_normal.jpg",
+          "created_at": "2009-01-08T11:24:11.000Z",
+          "username": "FAOeagriculture",
+          "public_metrics": {
+            "followers_count": 57941,
+            "following_count": 1341,
+            "tweet_count": 8820,
+            "listed_count": 921,
+            "like_count": 1151,
+            "media_count": 1174
+          },
+          "name": "FAO e-Agriculture",
+          "id": "18760893",
+          "pinned_tweet_id": "1928714778182136058",
+          "verified": false,
+          "location": "global",
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1668160097304866816/lhdwjfRj_normal.jpg",
+          "created_at": "2023-02-23T00:37:59.000Z",
+          "username": "BRoss11777",
+          "public_metrics": {
+            "followers_count": 574,
+            "following_count": 72,
+            "tweet_count": 3839,
+            "listed_count": 7,
+            "like_count": 48736,
+            "media_count": 2379
+          },
+          "name": "Betross777",
+          "id": "1628554658359681025",
+          "verified": false,
+          "protected": false
+        },
+        {
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1927003783050981376/5ZHY4rB9_normal.jpg",
+          "created_at": "2021-08-10T17:15:29.000Z",
+          "username": "ByAshJones",
+          "public_metrics": {
+            "followers_count": 292,
+            "following_count": 171,
+            "tweet_count": 3922,
+            "listed_count": 3,
+            "like_count": 28804,
+            "media_count": 286
+          },
+          "name": "Ash Jones",
+          "id": "1425143297429938177",
+          "verified": false,
+          "location": "Mental Rehearsal Classes ➡️",
+          "protected": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "1927653634600214946",
+      "oldest_id": "1927641884173689321",
+      "result_count": 10,
+      "next_token": "b26v89c19zqg8o3fsc2920ezstbhrbc3agnn58kwaih6l"
+    }
+  },
+  "_rateLimit": {
+    "limit": 1,
+    "remaining": 0,
+    "reset": 1748857342
+  },
+  "_instance": {
+    "_currentUser": null,
+    "_currentUserV2": null,
+    "_requestMaker": {
+      "rateLimits": {
+        "https://api.x.com/2/tweets/search/recent": {
+          "limit": 1,
+          "remaining": 0,
+          "reset": 1748857342
+        }
+      },
+      "clientSettings": {},
+      "consumerToken": "5Gy1hh3DXS0kUGfFnJIAKcQe6",
+      "consumerSecret": "P3DphMvf2BIPa93jOc2YrNJpVtrCOEtThZTzcJdbkhqwXZwHWh",
+      "accessToken": "1928872670118162433-Q366LqLrzUqjGg8PXwgw0V1xFO7i6G",
+      "accessSecret": "JNiKr21A8FRqYVA1VmyBEFIGsQ3ItDhEyCrrHJutLKT24",
+      "_oauth": {
+        "nonceLength": 32,
+        "consumerKeys": {
+          "key": "5Gy1hh3DXS0kUGfFnJIAKcQe6",
+          "secret": "P3DphMvf2BIPa93jOc2YrNJpVtrCOEtThZTzcJdbkhqwXZwHWh"
+        }
+      }
+    },
+    "_prefix": "https://api.x.com/2/"
+  },
+  "_queryParams": {
+    "query": "((AI agriculture ) ( agtech OR AI OR ML ) -( crypto gaming bitcoin entertainment celebrity movie music ) -is:retweet) lang:en",
+    "expansions": [
+      "author_id",
+      "geo.place_id",
+      "attachments.media_keys"
+    ],
+    "tweet.fields": [
+      "author_id",
+      "created_at",
+      "geo",
+      "id",
+      "referenced_tweets",
+      "public_metrics",
+      "entities"
+    ],
+    "user.fields": [
+      "id",
+      "location",
+      "public_metrics",
+      "username",
+      "verified",
+      "protected",
+      "pinned_tweet_id",
+      "profile_image_url",
+      "created_at"
+    ],
+    "place.fields": [
+      "contained_within",
+      "country",
+      "country_code",
+      "full_name",
+      "geo",
+      "id",
+      "name",
+      "place_type"
+    ],
+    "media.fields": [
+      "duration_ms",
+      "height",
+      "media_key",
+      "preview_image_url",
+      "type",
+      "url",
+      "width",
+      "public_metrics",
+      "alt_text",
+      "variants"
+    ],
+    "max_results": 10,
+    "start_time": "2025-05-27T09:11:38.825Z",
+    "end_time": "2025-05-28T09:11:28.825Z"
+  },
+  "_endpoint": "tweets/search/recent"
+}

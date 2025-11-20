@@ -1,0 +1,31 @@
+# Project specific
+# mediaBuzz
+mediaBuzz/node_modules
+mediaBuzz/.env
+# socialBuzz
+socialBuzz/Util/constants.json
+socialBuzz/node_modules
+socialBuzz/.env
+# webshotBuzz
+webshotBuzz/node_modules
+webshotBuzz/.env
+# videoBuzz
+videoBuzz/node_modules
+videoBuzz/.env
+# campaignBuzz
+campaignBuzz/node_modules
+campaignBuzz/.env
+
+
+/node_modules
+/.env
+
+.vs
+
+*node_modules
+*.env
+
+COPILOT_INSTRUCTIONS.md
+
+/scripts
+

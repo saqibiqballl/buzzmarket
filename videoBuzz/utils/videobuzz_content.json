@@ -1,0 +1,200 @@
+{
+  "mappings": {
+    "properties": {
+      "projectId": {
+        "type": "keyword"
+      },
+      "projectName": {
+        "type": "text"
+      },
+      "query": {
+        "type": "text"
+      },
+      "videoId": {
+        "type": "keyword"
+      },
+      "channelId": {
+        "type": "keyword"
+      },
+      "channelTitle": {
+        "type": "text"
+      },
+      "channelProfile": {
+        "properties": {
+          "title": {
+            "type": "text"
+          },
+          "description": {
+            "type": "text"
+          },
+          "subscriberCount": {
+            "type": "text"
+          },
+          "videoCount": {
+            "type": "text"
+          },
+          "viewCount": {
+            "type": "text"
+          },
+          "customUrl": {
+            "type": "text"
+          },
+          "thumbnails": {
+            "properties": {
+              "default": {
+                "properties": {
+                  "url": {
+                    "type": "text"
+                  },
+                  "width": {
+                    "type": "integer"
+                  },
+                  "height": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "medium": {
+                "properties": {
+                  "url": {
+                    "type": "text"
+                  },
+                  "width": {
+                    "type": "integer"
+                  },
+                  "height": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "high": {
+                "properties": {
+                  "url": {
+                    "type": "text"
+                  },
+                  "width": {
+                    "type": "integer"
+                  },
+                  "height": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          },
+          "bannerUrl": {
+            "type": "text"
+          }
+        }
+      },
+      "tags": {
+        "type": "keyword"
+      },
+      "categoryId": {
+        "type": "keyword"
+      },
+      "title": {
+        "type": "text"
+      },
+      "description": {
+        "type": "text"
+      },
+      "channel": {
+        "type": "text"
+      },
+      "publishedAt": {
+        "type": "date"
+      },
+      "thumbnails": {
+        "properties": {
+          "default": {
+            "properties": {
+              "url": {
+                "type": "text"
+              },
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              }
+            }
+          },
+          "medium": {
+            "properties": {
+              "url": {
+                "type": "text"
+              },
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              }
+            }
+          },
+          "high": {
+            "properties": {
+              "url": {
+                "type": "text"
+              },
+              "width": {
+                "type": "integer"
+              },
+              "height": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      },
+      "statistics": {
+        "properties": {
+          "viewCount": {
+            "type": "long"
+          },
+          "likeCount": {
+            "type": "long"
+          },
+          "commentCount": {
+            "type": "long"
+          },
+          "favoriteCount": {
+            "type": "long"
+          }
+        }
+      },
+      "duration": {
+        "type": "keyword"
+      },
+      "dimension": {
+        "type": "keyword"
+      },
+      "definition": {
+        "type": "keyword"
+      },
+      "caption": {
+        "type": "boolean"
+      },
+      "licensedContent": {
+        "type": "boolean"
+      },
+      "topicCategories": {
+        "type": "keyword"
+      },
+      "location": {
+        "properties": {
+          "latitude": {
+            "type": "float"
+          },
+          "longitude": {
+            "type": "float"
+          }
+        }
+      },
+      "timestamp": {
+        "type": "date"
+      }
+    }
+  }
+}

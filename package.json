@@ -1,0 +1,46 @@
+{
+  "name": "market-radar-backend",
+  "version": "1.0.0",
+  "description": "Market Radar Backend - Unified service manager for all microservices",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-all.js",
+    "dev:social": "node scripts/dev-service.js socialBuzz",
+    "dev:media": "node scripts/dev-service.js mediaBuzz",
+    "dev:video": "node scripts/dev-service.js videoBuzz",
+    "dev:webshot": "node scripts/dev-service.js webshotBuzz", 
+    "dev:campaign": "node scripts/dev-service.js campaignBuilder",
+    "start": "node scripts/start-all.js",
+    "start:social": "node scripts/start-service.js socialBuzz",
+    "start:media": "node scripts/start-service.js mediaBuzz",
+    "start:video": "node scripts/start-service.js videoBuzz",
+    "start:webshot": "node scripts/start-service.js webshotBuzz",
+    "start:campaign": "node scripts/start-service.js campaignBuilder",
+    "install:all": "node scripts/install-all.js",
+    "setup": "node scripts/setup-env.js",
+    "clean": "node scripts/clean.js",
+    "status": "node scripts/status.js",
+    "logs": "node scripts/logs.js",
+    "stop": "node scripts/stop.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "chalk": "^4.1.2",
+    "cross-spawn": "^7.0.3",
+    "ps-tree": "^1.2.0",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  },
+  "author": "Market Radar Team",
+  "license": "ISC",
+  "workspaces": [
+    "socialBuzz",
+    "mediaBuzz", 
+    "videoBuzz",
+    "webshotBuzz",
+    "campaignBuilder"
+  ]
+}

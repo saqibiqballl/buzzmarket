@@ -1,0 +1,52 @@
+{
+  "name": "webshotbuzz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "set NODE_ENV=production && node app.js",
+    "dev": "set NODE_ENV=development && nodemon app.js"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.13.0",
+    "@ghostery/adblocker-puppeteer": "^2.5.0",
+    "@sentry/node": "^8.42.0",
+    "async": "^3.2.5",
+    "axios": "^1.8.3",
+    "compression": "^1.8.0",
+    "cookie-parser": "~1.4.4",
+    "cors": "^2.8.5",
+    "cross-fetch": "^4.1.0",
+    "date-fns": "^3.6.0",
+    "dayjs": "^1.11.13",
+    "debug": "~2.6.9",
+    "dotenv": "^16.4.4",
+    "express": "~4.16.1",
+    "helmet": "^8.1.0",
+    "http-errors": "~1.6.3",
+    "jade": "~1.11.0",
+    "joi": "^17.13.3",
+    "lodash": "^4.17.21",
+    "minio": "^8.0.1",
+    "moment": "^2.30.1",
+    "mongoose": "^8.15.0",
+    "morgan": "~1.9.1",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^23.0.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-block-resources": "^2.4.3",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-user-preferences": "^2.4.1",
+    "sharp": "^0.34.2",
+    "socket.io": "^4.8.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "tough-cookie": "^4.1.4",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "clipboardy": "^4.0.0",
+    "nodemon": "^3.0.3"
+  }
+}

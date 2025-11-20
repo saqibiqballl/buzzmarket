@@ -1,0 +1,15 @@
+mediaBuzz/node_modules
+socialBuzz/node_modules
+webshotBuzz/node_modules
+videoBuzz/node_modules
+
+mediaBuzz/.env
+socialBuzz/.env
+webshotBuzz/.env
+videoBuzz/.env
+mediaBuzz/.env.example
+socialBuzz/.env.example
+webshotBuzz/.env.example
+videoBuzz/.env.example
+
+.vs

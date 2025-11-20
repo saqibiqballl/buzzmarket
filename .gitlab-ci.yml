@@ -1,0 +1,88 @@
+stages:
+  - deploy
+
+before_script:
+  - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client jq -y )'
+  - eval $(ssh-agent -s)
+  - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+  - mkdir -p ~/.ssh
+  - chmod 700 ~/.ssh
+  - ssh-keyscan -p $SSH_PORT $SSH_HOST >> ~/.ssh/known_hosts
+
+deploy_to_server:
+  stage: deploy
+  environment:
+    name: development/main
+  tags:
+    - gov-server
+  only:
+    - dev_saqib
+  script:
+    - echo "Starting deployment..."
+
+    # ⛔ Prevent GitLab from exiting on SSH error
+    - |
+      set +e
+      ssh -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" bash -c '
+        > /home/marketbu/public_html/first_deployment_backend.log
+        echo "------ Deployment Started: $(date) ------" | tee -a /home/marketbu/public_html/first_deployment_backend.log
+
+        cd /home/marketbu/public_html/market-radar-backend || { echo "❌ Failed to cd into /home/marketbu/public_html/market-radar-backend" | tee -a /home/marketbu/public_html/first_deployment_backend.log; exit 1; }
+
+        set +e
+        git restore .
+        git pull origin dev_saqib 2>&1 | tee -a /home/marketbu/public_html/first_deployment_backend.log
+        GIT_STATUS=${PIPESTATUS[0]}
+        set -e
+
+        if [ "$GIT_STATUS" -ne 0 ]; then
+          echo "❌ Git pull failed with code $GIT_STATUS" | tee -a /home/marketbu/public_html/first_deployment_backend.log
+          exit $GIT_STATUS
+        fi
+        /opt/nvm/versions/node/v18.16.0/bin/pm2 restart mb-0-socialBuzz mb-1-mediaBuzz mb-2-videoBuzz mb-3-webshotBuzz
+        git push origin main | tee -a /home/marketbu/public_html/first_deployment_backend.log
+
+        echo "------ Deployment Completed: $(date) ------" | tee -a /home/marketbu/public_html/first_deployment_backend.log
+      '
+      DEPLOY_STATUS=$?
+      set -e
+
+      # 📥 Fetch remote logs
+      ssh -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" "cat /home/marketbu/public_html/first_deployment_backend.log" > deploy.log || echo "⚠️ Could not fetch remote log"
+
+      # 📝 Format logs and timestamp
+      LOG_CONTENT=$(cat deploy.log | jq -Rs .)
+      JOB_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
+
+      # 📡 Send logs to Elasticsearch
+      JSON_PAYLOAD=$(jq -n \
+        --arg repo "$CI_PROJECT_NAME" \
+        --arg branch "$CI_COMMIT_REF_NAME" \
+        --arg stage "deploy" \
+        --arg runner "$CI_RUNNER_DESCRIPTION" \
+        --arg env "$CI_ENVIRONMENT_NAME" \
+        --arg status "$( [ "$DEPLOY_STATUS" = "0" ] && echo success || echo failed )" \
+        --arg logs "$LOG_CONTENT" \
+        --arg date "$JOB_DATE" \
+        '{
+          repository_name: $repo,
+          branch: $branch,
+          stage: $stage,
+          git_runner: $runner,
+          environment: $env,
+          job_stage: $stage,
+          job_status: $status,
+          job_logs: $logs,
+          job_date: $date
+        }')
+
+      echo "📡 Sending deployment logs to Elasticsearch..."
+      curl -i -s -w "\nHTTP Status: %{http_code}\n" -X POST "https://${ELASTICSEARCH_USER}:${ELASTICSEARCH_PASSWORD}@${ELASTICSEARCH_HOST}/${ELASTICSEARCH_INDEX}/_doc" \
+        -H "Content-Type: application/json" \
+        -d "$JSON_PAYLOAD"
+
+      # ⛔ Finally, exit properly to fail the job.
+      if [ "$DEPLOY_STATUS" -ne 0 ]; then
+        echo "❌ Deployment failed with exit code $DEPLOY_STATUS"
+        exit "$DEPLOY_STATUS"
+      fi

@@ -1,0 +1,2292 @@
+[
+  {
+    "_id": "6836e925b371434383b2c354",
+    "domain_name": "https://mediadir.eventassay.com/",
+    "label": "MediaDir",
+    "screenshot_urls": [
+      "https://mediadir.eventassay.com/",
+      "https://mediadir.eventassay.com/pricing"
+    ],
+    "category": [
+      "News & Entertainment"
+    ],
+    "sub_categories": [
+      "News & Current Events"
+    ],
+    "primary_language": "en",
+    "pub_country": "USA",
+    "pub_state": [
+      "US-AL"
+    ],
+    "website_type": [
+      "digital_native"
+    ],
+    "screenshots": [],
+    "__v": 0,
+    "pdfUrls": [],
+    "imageUrls": []
+  },
+  {
+    "_id": "682b7ef5248c838a91b6fa00",
+    "domain_name": "https://www.fifa.com",
+    "label": "FIFA",
+    "screenshot_urls": [
+      "https://www.fifa.com/en"
+    ],
+    "category": [
+      "News & Entertainment"
+    ],
+    "sub_categories": [],
+    "primary_language": "en",
+    "pub_country": "GBR",
+    "pub_state": [],
+    "website_type": [],
+    "screenshots": [],
+    "__v": 0,
+    "pdfUrls": [],
+    "imageUrls": []
+  },
+  {
+    "_id": "6824c62e16e9d7d57fefe9ff",
+    "domain_name": "https://www.nato.int/",
+    "label": "NATO",
+    "screenshot_urls": [
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n"
+    ],
+    "category": [
+      "Health & Medicine"
+    ],
+    "sub_categories": [],
+    "primary_language": "ur",
+    "pub_country": "PAK",
+    "pub_state": [
+      "US-AL"
+    ],
+    "website_type": [
+      "digital_native"
+    ],
+    "screenshots": [
+      {
+        "screenshotId": {
+          "_id": "683bde7d4da7f9278cb4557b",
+          "uniqueID": "e5bacc50-88ee-414f-aadc-82614ac55e98",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/01/e5bacc50-88ee-414f-aadc-82614ac55e98-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683bde7d4da7f9278cb4557c"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/01/e5bacc50-88ee-414f-aadc-82614ac55e98-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T05:00:45.965Z",
+          "createdAt": "2025-06-01T05:00:45.965Z",
+          "updatedAt": "2025-06-01T05:00:45.965Z",
+          "__v": 0
+        },
+        "_id": "683bde7d4da7f9278cb4557e"
+      },
+      {
+        "screenshotId": {
+          "_id": "683c87384da7f9278cb45590",
+          "uniqueID": "46bcdda5-884d-4724-adce-3763ccc1a7c5",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/01/46bcdda5-884d-4724-adce-3763ccc1a7c5-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683c87384da7f9278cb45591"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/01/46bcdda5-884d-4724-adce-3763ccc1a7c5-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T17:00:40.517Z",
+          "createdAt": "2025-06-01T17:00:40.517Z",
+          "updatedAt": "2025-06-01T17:00:40.517Z",
+          "__v": 0
+        },
+        "_id": "683c87384da7f9278cb45593"
+      },
+      {
+        "screenshotId": {
+          "_id": "683d2fff4da7f9278cb455a5",
+          "uniqueID": "3db44f71-8a59-4003-8aa9-b4bfee047fa5",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/02/3db44f71-8a59-4003-8aa9-b4bfee047fa5-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683d2fff4da7f9278cb455a6"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/02/3db44f71-8a59-4003-8aa9-b4bfee047fa5-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T05:00:47.709Z",
+          "createdAt": "2025-06-02T05:00:47.710Z",
+          "updatedAt": "2025-06-02T05:00:47.710Z",
+          "__v": 0
+        },
+        "_id": "683d2fff4da7f9278cb455a8"
+      },
+      {
+        "screenshotId": {
+          "_id": "683dd8b74da7f9278cb455c3",
+          "uniqueID": "d9186f73-60af-424c-b8b4-bc2bda0348fe",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/02/d9186f73-60af-424c-b8b4-bc2bda0348fe-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683dd8b74da7f9278cb455c4"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/02/d9186f73-60af-424c-b8b4-bc2bda0348fe-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T17:00:39.689Z",
+          "createdAt": "2025-06-02T17:00:39.690Z",
+          "updatedAt": "2025-06-02T17:00:39.690Z",
+          "__v": 0
+        },
+        "_id": "683dd8b74da7f9278cb455c6"
+      },
+      {
+        "screenshotId": {
+          "_id": "683df5161bc03a6d10225aee",
+          "uniqueID": "b335637a-05f5-4327-8419-6f1b18e6d032",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/03/b335637a-05f5-4327-8419-6f1b18e6d032-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683df5161bc03a6d10225aef"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/03/b335637a-05f5-4327-8419-6f1b18e6d032-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T19:01:42.208Z",
+          "createdAt": "2025-06-02T19:01:42.216Z",
+          "updatedAt": "2025-06-02T19:01:42.216Z",
+          "__v": 0
+        },
+        "_id": "683df5161bc03a6d10225af1"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e816e10fc882b0c0b2b25",
+          "uniqueID": "3e2a8601-b2d2-47c1-8c7b-032094dce6c1",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/03/3e2a8601-b2d2-47c1-8c7b-032094dce6c1-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e816e10fc882b0c0b2b26"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/03/3e2a8601-b2d2-47c1-8c7b-032094dce6c1-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T05:00:30.332Z",
+          "createdAt": "2025-06-03T05:00:30.333Z",
+          "updatedAt": "2025-06-03T05:00:30.333Z",
+          "__v": 0
+        },
+        "_id": "683e816e10fc882b0c0b2b28"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e9de21bc03a6d10225b03",
+          "uniqueID": "c393ed57-f254-48f3-992f-e06f849fabab",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/03/c393ed57-f254-48f3-992f-e06f849fabab-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e9de21bc03a6d10225b04"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/03/c393ed57-f254-48f3-992f-e06f849fabab-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T07:01:54.017Z",
+          "createdAt": "2025-06-03T07:01:54.020Z",
+          "updatedAt": "2025-06-03T07:01:54.020Z",
+          "__v": 0
+        },
+        "_id": "683e9de21bc03a6d10225b06"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f2a34345de62b777f85fb",
+          "uniqueID": "aee23d2d-3ed2-4440-9336-85524422a246",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/03/aee23d2d-3ed2-4440-9336-85524422a246-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f2a34345de62b777f85fc"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/03/aee23d2d-3ed2-4440-9336-85524422a246-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T17:00:36.351Z",
+          "createdAt": "2025-06-03T17:00:36.352Z",
+          "updatedAt": "2025-06-03T17:00:36.352Z",
+          "__v": 0
+        },
+        "_id": "683f2a34345de62b777f85fe"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f46bf1bc03a6d10225b28",
+          "uniqueID": "92940551-c486-49fc-94e5-c63fad2c3504",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/04/92940551-c486-49fc-94e5-c63fad2c3504-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f46bf1bc03a6d10225b29"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/04/92940551-c486-49fc-94e5-c63fad2c3504-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T19:02:23.659Z",
+          "createdAt": "2025-06-03T19:02:23.660Z",
+          "updatedAt": "2025-06-03T19:02:23.660Z",
+          "__v": 0
+        },
+        "_id": "683f46bf1bc03a6d10225b2b"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fd2f3345de62b777f8615",
+          "uniqueID": "207c00a0-cf10-40d3-8764-871aaa784e81",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/04/207c00a0-cf10-40d3-8764-871aaa784e81-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fd2f3345de62b777f8616"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/04/207c00a0-cf10-40d3-8764-871aaa784e81-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T05:00:35.239Z",
+          "createdAt": "2025-06-04T05:00:35.240Z",
+          "updatedAt": "2025-06-04T05:00:35.240Z",
+          "__v": 0
+        },
+        "_id": "683fd2f3345de62b777f8618"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fef671bc03a6d10225bf3",
+          "uniqueID": "7b693871-8dfd-4964-ba2a-7915f995363f",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/04/7b693871-8dfd-4964-ba2a-7915f995363f-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fef671bc03a6d10225bf4"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/04/7b693871-8dfd-4964-ba2a-7915f995363f-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T07:01:59.281Z",
+          "createdAt": "2025-06-04T07:01:59.284Z",
+          "updatedAt": "2025-06-04T07:01:59.284Z",
+          "__v": 0
+        },
+        "_id": "683fef671bc03a6d10225bf6"
+      },
+      {
+        "screenshotId": {
+          "_id": "68407baf78bb8dc953ee98a7",
+          "uniqueID": "a70b3ed1-6e7d-4319-a831-f664c8b8bd7e",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/04/a70b3ed1-6e7d-4319-a831-f664c8b8bd7e-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68407baf78bb8dc953ee98a8"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/04/a70b3ed1-6e7d-4319-a831-f664c8b8bd7e-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T17:00:31.634Z",
+          "createdAt": "2025-06-04T17:00:31.635Z",
+          "updatedAt": "2025-06-04T17:00:31.635Z",
+          "__v": 0
+        },
+        "_id": "68407baf78bb8dc953ee98aa"
+      },
+      {
+        "screenshotId": {
+          "_id": "684098201bc03a6d10225c08",
+          "uniqueID": "a2be3b6c-42bb-43ea-9ffb-1f8630707184",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/05/a2be3b6c-42bb-43ea-9ffb-1f8630707184-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684098201bc03a6d10225c09"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/05/a2be3b6c-42bb-43ea-9ffb-1f8630707184-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T19:01:52.299Z",
+          "createdAt": "2025-06-04T19:01:52.301Z",
+          "updatedAt": "2025-06-04T19:01:52.301Z",
+          "__v": 0
+        },
+        "_id": "684098201bc03a6d10225c0b"
+      },
+      {
+        "screenshotId": {
+          "_id": "68412479058dd07ddf7d97f6",
+          "uniqueID": "eacca48a-32a0-42a8-a758-5cc66ec227f4",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/05/eacca48a-32a0-42a8-a758-5cc66ec227f4-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68412479058dd07ddf7d97f7"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/05/eacca48a-32a0-42a8-a758-5cc66ec227f4-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T05:00:41.976Z",
+          "createdAt": "2025-06-05T05:00:41.976Z",
+          "updatedAt": "2025-06-05T05:00:41.976Z",
+          "__v": 0
+        },
+        "_id": "68412479058dd07ddf7d97f9"
+      },
+      {
+        "screenshotId": {
+          "_id": "6841cd2c53c89a510702e857",
+          "uniqueID": "0ebc6500-6ec1-40af-a4b2-c576948c12e2",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/05/0ebc6500-6ec1-40af-a4b2-c576948c12e2-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6841cd2c53c89a510702e858"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/05/0ebc6500-6ec1-40af-a4b2-c576948c12e2-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T17:00:28.297Z",
+          "createdAt": "2025-06-05T17:00:28.299Z",
+          "updatedAt": "2025-06-05T17:00:28.299Z",
+          "__v": 0
+        },
+        "_id": "6841cd2c53c89a510702e85a"
+      },
+      {
+        "screenshotId": {
+          "_id": "684275f853c89a510702ecba",
+          "uniqueID": "de70584d-8e0f-49f2-8fd3-00cdad8f5f4c",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/06/de70584d-8e0f-49f2-8fd3-00cdad8f5f4c-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684275f853c89a510702ecbb"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/06/de70584d-8e0f-49f2-8fd3-00cdad8f5f4c-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T05:00:40.844Z",
+          "createdAt": "2025-06-06T05:00:40.844Z",
+          "updatedAt": "2025-06-06T05:00:40.844Z",
+          "__v": 0
+        },
+        "_id": "684275f853c89a510702ecbd"
+      },
+      {
+        "screenshotId": {
+          "_id": "68431ee153c89a510702eccf",
+          "uniqueID": "beabc621-ceae-4ad3-83c8-f4eaa2c54c0d",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/06/beabc621-ceae-4ad3-83c8-f4eaa2c54c0d-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68431ee153c89a510702ecd0"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/06/beabc621-ceae-4ad3-83c8-f4eaa2c54c0d-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T17:01:21.916Z",
+          "createdAt": "2025-06-06T17:01:21.916Z",
+          "updatedAt": "2025-06-06T17:01:21.916Z",
+          "__v": 0
+        },
+        "_id": "68431ee153c89a510702ecd2"
+      },
+      {
+        "screenshotId": {
+          "_id": "6843c80e53c89a510702ece4",
+          "uniqueID": "fa8e43b0-7426-405a-83de-b72f58c56067",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/07/fa8e43b0-7426-405a-83de-b72f58c56067-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6843c80e53c89a510702ece5"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/07/fa8e43b0-7426-405a-83de-b72f58c56067-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T05:03:10.483Z",
+          "createdAt": "2025-06-07T05:03:10.484Z",
+          "updatedAt": "2025-06-07T05:03:10.484Z",
+          "__v": 0
+        },
+        "_id": "6843c80e53c89a510702ece7"
+      },
+      {
+        "screenshotId": {
+          "_id": "684470cb53c89a510702ecf9",
+          "uniqueID": "d40384b2-1133-45b2-b4f6-7129689053a1",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/07/d40384b2-1133-45b2-b4f6-7129689053a1-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684470cb53c89a510702ecfa"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/07/d40384b2-1133-45b2-b4f6-7129689053a1-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T17:03:07.290Z",
+          "createdAt": "2025-06-07T17:03:07.290Z",
+          "updatedAt": "2025-06-07T17:03:07.290Z",
+          "__v": 0
+        },
+        "_id": "684470cb53c89a510702ecfc"
+      },
+      {
+        "screenshotId": {
+          "_id": "6845199b53c89a510702ed0e",
+          "uniqueID": "32c74577-533a-446f-b0a9-9a386ed9fca3",
+          "domain_name": "www.youtube.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.youtube.com/2025/06/08/32c74577-533a-446f-b0a9-9a386ed9fca3-www.youtube.com-320x240.png",
+          "original_url": "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6845199b53c89a510702ed0f"
+          },
+          "path_reference": "webshotbuzz/sources/www.youtube.com/2025/06/08/32c74577-533a-446f-b0a9-9a386ed9fca3-www.youtube.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-08T05:03:23.685Z",
+          "createdAt": "2025-06-08T05:03:23.686Z",
+          "updatedAt": "2025-06-08T05:03:23.686Z",
+          "__v": 0
+        },
+        "_id": "6845199b53c89a510702ed11"
+      }
+    ],
+    "__v": 0,
+    "pdfUrls": [],
+    "imageUrls": [
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n",
+      "https://www.youtube.com/watch?v=aWa_Sd_IBME&pp=ygUJdHJhdmVsaW5n"
+    ]
+  },
+  {
+    "_id": "6813a96d4df6908e85b24795",
+    "domain_name": "culinary.eventassay.com",
+    "label": "Culinary",
+    "screenshot_urls": [
+      "https://culinary.eventassay.com/"
+    ],
+    "category": [
+      "Business"
+    ],
+    "sub_categories": [
+      ""
+    ],
+    "primary_language": "Afar",
+    "pub_country": "USA",
+    "pub_state": [
+      "Alabama"
+    ],
+    "website_type": [
+      "print_native"
+    ],
+    "screenshots": [
+      {
+        "screenshotId": {
+          "_id": "683bde784da7f9278cb45576",
+          "uniqueID": "a5dc46ab-c19b-4f49-8653-27b582a10ceb",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/01/a5dc46ab-c19b-4f49-8653-27b582a10ceb-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683bde784da7f9278cb45577"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/01/a5dc46ab-c19b-4f49-8653-27b582a10ceb-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T05:00:40.650Z",
+          "createdAt": "2025-06-01T05:00:40.651Z",
+          "updatedAt": "2025-06-01T05:00:40.651Z",
+          "__v": 0
+        },
+        "_id": "683bde784da7f9278cb45579"
+      },
+      {
+        "screenshotId": {
+          "_id": "683c87304da7f9278cb4558b",
+          "uniqueID": "70a51600-c5e1-49d1-943f-227559125a6a",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/01/70a51600-c5e1-49d1-943f-227559125a6a-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683c87304da7f9278cb4558c"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/01/70a51600-c5e1-49d1-943f-227559125a6a-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T17:00:32.997Z",
+          "createdAt": "2025-06-01T17:00:32.997Z",
+          "updatedAt": "2025-06-01T17:00:32.997Z",
+          "__v": 0
+        },
+        "_id": "683c87304da7f9278cb4558e"
+      },
+      {
+        "screenshotId": {
+          "_id": "683d2ff74da7f9278cb455a0",
+          "uniqueID": "81c9b89b-7ced-466b-8a11-6ae5c2837f55",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/02/81c9b89b-7ced-466b-8a11-6ae5c2837f55-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683d2ff74da7f9278cb455a1"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/02/81c9b89b-7ced-466b-8a11-6ae5c2837f55-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T05:00:39.798Z",
+          "createdAt": "2025-06-02T05:00:39.798Z",
+          "updatedAt": "2025-06-02T05:00:39.798Z",
+          "__v": 0
+        },
+        "_id": "683d2ff74da7f9278cb455a3"
+      },
+      {
+        "screenshotId": {
+          "_id": "683dd8af4da7f9278cb455be",
+          "uniqueID": "4903bf90-9c9e-4d16-b752-fb82a07c750e",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/02/4903bf90-9c9e-4d16-b752-fb82a07c750e-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683dd8af4da7f9278cb455bf"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/02/4903bf90-9c9e-4d16-b752-fb82a07c750e-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T17:00:31.092Z",
+          "createdAt": "2025-06-02T17:00:31.092Z",
+          "updatedAt": "2025-06-02T17:00:31.092Z",
+          "__v": 0
+        },
+        "_id": "683dd8af4da7f9278cb455c1"
+      },
+      {
+        "screenshotId": {
+          "_id": "683df4f71bc03a6d10225ae9",
+          "uniqueID": "d45e5af9-70eb-4291-9889-7ba8d5ac8663",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/03/d45e5af9-70eb-4291-9889-7ba8d5ac8663-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683df4f71bc03a6d10225aea"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/03/d45e5af9-70eb-4291-9889-7ba8d5ac8663-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T19:01:11.757Z",
+          "createdAt": "2025-06-02T19:01:11.758Z",
+          "updatedAt": "2025-06-02T19:01:11.758Z",
+          "__v": 0
+        },
+        "_id": "683df4f81bc03a6d10225aec"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e816210fc882b0c0b2b20",
+          "uniqueID": "067778a4-3af5-4903-84fd-c6b6533f771b",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/03/067778a4-3af5-4903-84fd-c6b6533f771b-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e816210fc882b0c0b2b21"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/03/067778a4-3af5-4903-84fd-c6b6533f771b-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T05:00:18.716Z",
+          "createdAt": "2025-06-03T05:00:18.726Z",
+          "updatedAt": "2025-06-03T05:00:18.726Z",
+          "__v": 0
+        },
+        "_id": "683e816210fc882b0c0b2b23"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e9d9d1bc03a6d10225af4",
+          "uniqueID": "c78e7eff-32d1-40c8-9686-ed1753f1398d",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/03/c78e7eff-32d1-40c8-9686-ed1753f1398d-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e9d9d1bc03a6d10225af5"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/03/c78e7eff-32d1-40c8-9686-ed1753f1398d-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T07:00:45.954Z",
+          "createdAt": "2025-06-03T07:00:45.955Z",
+          "updatedAt": "2025-06-03T07:00:45.955Z",
+          "__v": 0
+        },
+        "_id": "683e9d9f1bc03a6d10225af7"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f2a28345de62b777f85f1",
+          "uniqueID": "b39f5d3f-8573-4fff-b7e3-56527979a17c",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/03/b39f5d3f-8573-4fff-b7e3-56527979a17c-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f2a28345de62b777f85f2"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/03/b39f5d3f-8573-4fff-b7e3-56527979a17c-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T17:00:24.981Z",
+          "createdAt": "2025-06-03T17:00:24.985Z",
+          "updatedAt": "2025-06-03T17:00:24.985Z",
+          "__v": 0
+        },
+        "_id": "683f2a29345de62b777f85f4"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f46ab1bc03a6d10225b23",
+          "uniqueID": "265e0c7a-22ee-4151-8ded-6cc114518e5a",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/04/265e0c7a-22ee-4151-8ded-6cc114518e5a-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f46ab1bc03a6d10225b24"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/04/265e0c7a-22ee-4151-8ded-6cc114518e5a-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T19:02:03.558Z",
+          "createdAt": "2025-06-03T19:02:03.559Z",
+          "updatedAt": "2025-06-03T19:02:03.559Z",
+          "__v": 0
+        },
+        "_id": "683f46ab1bc03a6d10225b26"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fd2e7345de62b777f8606",
+          "uniqueID": "33d9cef7-e606-44db-b0a4-2808ea71bdee",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/04/33d9cef7-e606-44db-b0a4-2808ea71bdee-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fd2e7345de62b777f8607"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/04/33d9cef7-e606-44db-b0a4-2808ea71bdee-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T05:00:23.466Z",
+          "createdAt": "2025-06-04T05:00:23.469Z",
+          "updatedAt": "2025-06-04T05:00:23.469Z",
+          "__v": 0
+        },
+        "_id": "683fd2e7345de62b777f8609"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fef461bc03a6d10225bee",
+          "uniqueID": "3ea60fc5-d872-4566-a0b6-f359efd58c75",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/04/3ea60fc5-d872-4566-a0b6-f359efd58c75-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fef461bc03a6d10225bef"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/04/3ea60fc5-d872-4566-a0b6-f359efd58c75-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T07:01:26.066Z",
+          "createdAt": "2025-06-04T07:01:26.068Z",
+          "updatedAt": "2025-06-04T07:01:26.068Z",
+          "__v": 0
+        },
+        "_id": "683fef471bc03a6d10225bf1"
+      },
+      {
+        "screenshotId": {
+          "_id": "68407ba478bb8dc953ee989d",
+          "uniqueID": "427d679e-6415-4254-90d4-638c521f4931",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/04/427d679e-6415-4254-90d4-638c521f4931-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68407ba478bb8dc953ee989e"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/04/427d679e-6415-4254-90d4-638c521f4931-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T17:00:20.776Z",
+          "createdAt": "2025-06-04T17:00:20.785Z",
+          "updatedAt": "2025-06-04T17:00:20.785Z",
+          "__v": 0
+        },
+        "_id": "68407ba478bb8dc953ee98a0"
+      },
+      {
+        "screenshotId": {
+          "_id": "684098061bc03a6d10225c03",
+          "uniqueID": "bafd4d52-a04a-43bf-ac46-52f4522be03f",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/05/bafd4d52-a04a-43bf-ac46-52f4522be03f-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684098061bc03a6d10225c04"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/05/bafd4d52-a04a-43bf-ac46-52f4522be03f-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T19:01:26.197Z",
+          "createdAt": "2025-06-04T19:01:26.198Z",
+          "updatedAt": "2025-06-04T19:01:26.198Z",
+          "__v": 0
+        },
+        "_id": "684098061bc03a6d10225c06"
+      },
+      {
+        "screenshotId": {
+          "_id": "68412472058dd07ddf7d97f1",
+          "uniqueID": "2fe7d464-4460-4744-ae68-46f17e30cce2",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/05/2fe7d464-4460-4744-ae68-46f17e30cce2-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68412472058dd07ddf7d97f2"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/05/2fe7d464-4460-4744-ae68-46f17e30cce2-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T05:00:34.151Z",
+          "createdAt": "2025-06-05T05:00:34.152Z",
+          "updatedAt": "2025-06-05T05:00:34.152Z",
+          "__v": 0
+        },
+        "_id": "68412472058dd07ddf7d97f4"
+      },
+      {
+        "screenshotId": {
+          "_id": "6841cd2153c89a510702e84d",
+          "uniqueID": "0ee2a215-5d49-4ba1-9fbf-f6956a0f69bb",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/05/0ee2a215-5d49-4ba1-9fbf-f6956a0f69bb-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6841cd2153c89a510702e84e"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/05/0ee2a215-5d49-4ba1-9fbf-f6956a0f69bb-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T17:00:17.273Z",
+          "createdAt": "2025-06-05T17:00:17.282Z",
+          "updatedAt": "2025-06-05T17:00:17.282Z",
+          "__v": 0
+        },
+        "_id": "6841cd2153c89a510702e850"
+      },
+      {
+        "screenshotId": {
+          "_id": "684275ef53c89a510702ecab",
+          "uniqueID": "94d98736-5431-4681-bc4a-150e6dbb3a26",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/06/94d98736-5431-4681-bc4a-150e6dbb3a26-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684275ef53c89a510702ecac"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/06/94d98736-5431-4681-bc4a-150e6dbb3a26-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T05:00:31.006Z",
+          "createdAt": "2025-06-06T05:00:31.011Z",
+          "updatedAt": "2025-06-06T05:00:31.011Z",
+          "__v": 0
+        },
+        "_id": "684275ef53c89a510702ecae"
+      },
+      {
+        "screenshotId": {
+          "_id": "68431ec853c89a510702ecc0",
+          "uniqueID": "39fd1a3c-16e2-45df-ac8b-c39213b941b1",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/06/39fd1a3c-16e2-45df-ac8b-c39213b941b1-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68431ec853c89a510702ecc1"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/06/39fd1a3c-16e2-45df-ac8b-c39213b941b1-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T17:00:56.279Z",
+          "createdAt": "2025-06-06T17:00:56.406Z",
+          "updatedAt": "2025-06-06T17:00:56.406Z",
+          "__v": 0
+        },
+        "_id": "68431ec953c89a510702ecc3"
+      },
+      {
+        "screenshotId": {
+          "_id": "6843c80653c89a510702ecdf",
+          "uniqueID": "ad0955b5-443d-4272-b2b1-a8ad79ddff69",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/07/ad0955b5-443d-4272-b2b1-a8ad79ddff69-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6843c80653c89a510702ece0"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/07/ad0955b5-443d-4272-b2b1-a8ad79ddff69-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T05:03:02.461Z",
+          "createdAt": "2025-06-07T05:03:02.462Z",
+          "updatedAt": "2025-06-07T05:03:02.462Z",
+          "__v": 0
+        },
+        "_id": "6843c80653c89a510702ece2"
+      },
+      {
+        "screenshotId": {
+          "_id": "684470c253c89a510702ecf4",
+          "uniqueID": "f4e62824-5d98-4794-88c1-b4113bd74a20",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/07/f4e62824-5d98-4794-88c1-b4113bd74a20-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684470c253c89a510702ecf5"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/07/f4e62824-5d98-4794-88c1-b4113bd74a20-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T17:02:58.480Z",
+          "createdAt": "2025-06-07T17:02:58.480Z",
+          "updatedAt": "2025-06-07T17:02:58.480Z",
+          "__v": 0
+        },
+        "_id": "684470c253c89a510702ecf7"
+      },
+      {
+        "screenshotId": {
+          "_id": "6845199253c89a510702ed09",
+          "uniqueID": "8584fb9c-2a9a-46eb-bc1c-a27c5bed0663",
+          "domain_name": "culinary.eventassay.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/culinary.eventassay.com/2025/06/08/8584fb9c-2a9a-46eb-bc1c-a27c5bed0663-culinary.eventassay.com-320x240.png",
+          "original_url": "https://culinary.eventassay.com/",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6845199253c89a510702ed0a"
+          },
+          "path_reference": "webshotbuzz/sources/culinary.eventassay.com/2025/06/08/8584fb9c-2a9a-46eb-bc1c-a27c5bed0663-culinary.eventassay.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-08T05:03:14.726Z",
+          "createdAt": "2025-06-08T05:03:14.727Z",
+          "updatedAt": "2025-06-08T05:03:14.727Z",
+          "__v": 0
+        },
+        "_id": "6845199253c89a510702ed0c"
+      }
+    ],
+    "__v": 0,
+    "pdfUrls": [],
+    "imageUrls": [
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/",
+      "https://culinary.eventassay.com/"
+    ]
+  },
+  {
+    "_id": "6807ed7c1ee8123826a67cc5",
+    "domain_name": "https://www.dawn.com/",
+    "label": "dawn",
+    "screenshot_urls": [
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars"
+    ],
+    "category": [
+      "Arts & Entertainment"
+    ],
+    "sub_categories": [
+      "Audio & Video"
+    ],
+    "primary_language": "Afrikaans",
+    "pub_country": "ARM",
+    "pub_state": [
+      "Carinthia"
+    ],
+    "website_type": [
+      "digital_native"
+    ],
+    "screenshots": [
+      {
+        "screenshotId": {
+          "_id": "683bde6d4da7f9278cb4556c",
+          "uniqueID": "86071f30-fb20-4cbe-830e-66f29ba16c38",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/01/86071f30-fb20-4cbe-830e-66f29ba16c38-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683bde6d4da7f9278cb4556d"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/01/86071f30-fb20-4cbe-830e-66f29ba16c38-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T05:00:29.480Z",
+          "createdAt": "2025-06-01T05:00:29.484Z",
+          "updatedAt": "2025-06-01T05:00:29.484Z",
+          "__v": 0
+        },
+        "_id": "683bde6d4da7f9278cb4556f"
+      },
+      {
+        "screenshotId": {
+          "_id": "683bde784da7f9278cb45571",
+          "uniqueID": "934bf9b1-82cb-4068-87a6-b22bb660022f",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/01/934bf9b1-82cb-4068-87a6-b22bb660022f-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683bde784da7f9278cb45572"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/01/934bf9b1-82cb-4068-87a6-b22bb660022f-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T05:00:40.305Z",
+          "createdAt": "2025-06-01T05:00:40.306Z",
+          "updatedAt": "2025-06-01T05:00:40.306Z",
+          "__v": 0
+        },
+        "_id": "683bde784da7f9278cb45574"
+      },
+      {
+        "screenshotId": {
+          "_id": "683c872e4da7f9278cb45581",
+          "uniqueID": "c670da62-c150-4c0e-a7fa-06eb7734db23",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/01/c670da62-c150-4c0e-a7fa-06eb7734db23-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683c872e4da7f9278cb45582"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/01/c670da62-c150-4c0e-a7fa-06eb7734db23-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T17:00:30.236Z",
+          "createdAt": "2025-06-01T17:00:30.239Z",
+          "updatedAt": "2025-06-01T17:00:30.239Z",
+          "__v": 0
+        },
+        "_id": "683c872e4da7f9278cb45584"
+      },
+      {
+        "screenshotId": {
+          "_id": "683c87304da7f9278cb45586",
+          "uniqueID": "a273ba2b-b69c-44c2-8352-b09d66c9f4a5",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/01/a273ba2b-b69c-44c2-8352-b09d66c9f4a5-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683c87304da7f9278cb45587"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/01/a273ba2b-b69c-44c2-8352-b09d66c9f4a5-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-01T17:00:32.730Z",
+          "createdAt": "2025-06-01T17:00:32.730Z",
+          "updatedAt": "2025-06-01T17:00:32.730Z",
+          "__v": 0
+        },
+        "_id": "683c87304da7f9278cb45589"
+      },
+      {
+        "screenshotId": {
+          "_id": "683d2ff54da7f9278cb45596",
+          "uniqueID": "b889e64a-c11a-47d5-98e5-0dd1dbbe25e0",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/02/b889e64a-c11a-47d5-98e5-0dd1dbbe25e0-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683d2ff54da7f9278cb45597"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/02/b889e64a-c11a-47d5-98e5-0dd1dbbe25e0-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T05:00:37.447Z",
+          "createdAt": "2025-06-02T05:00:37.450Z",
+          "updatedAt": "2025-06-02T05:00:37.450Z",
+          "__v": 0
+        },
+        "_id": "683d2ff54da7f9278cb45599"
+      },
+      {
+        "screenshotId": {
+          "_id": "683d2ff74da7f9278cb4559b",
+          "uniqueID": "154e2776-05a7-4a47-a780-b34e9b0ff376",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/02/154e2776-05a7-4a47-a780-b34e9b0ff376-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683d2ff74da7f9278cb4559c"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/02/154e2776-05a7-4a47-a780-b34e9b0ff376-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T05:00:39.280Z",
+          "createdAt": "2025-06-02T05:00:39.280Z",
+          "updatedAt": "2025-06-02T05:00:39.280Z",
+          "__v": 0
+        },
+        "_id": "683d2ff74da7f9278cb4559e"
+      },
+      {
+        "screenshotId": {
+          "_id": "683dd8ac4da7f9278cb455b4",
+          "uniqueID": "700a7d72-8af5-44fe-91d8-e0e94eee6bfc",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/02/700a7d72-8af5-44fe-91d8-e0e94eee6bfc-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683dd8ac4da7f9278cb455b5"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/02/700a7d72-8af5-44fe-91d8-e0e94eee6bfc-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T17:00:29.000Z",
+          "createdAt": "2025-06-02T17:00:29.004Z",
+          "updatedAt": "2025-06-02T17:00:29.004Z",
+          "__v": 0
+        },
+        "_id": "683dd8ad4da7f9278cb455b7"
+      },
+      {
+        "screenshotId": {
+          "_id": "683dd8ae4da7f9278cb455b9",
+          "uniqueID": "4b8280a2-16ab-48b4-8719-389f18354afc",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/02/4b8280a2-16ab-48b4-8719-389f18354afc-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683dd8ae4da7f9278cb455ba"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/02/4b8280a2-16ab-48b4-8719-389f18354afc-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T17:00:30.835Z",
+          "createdAt": "2025-06-02T17:00:30.835Z",
+          "updatedAt": "2025-06-02T17:00:30.835Z",
+          "__v": 0
+        },
+        "_id": "683dd8ae4da7f9278cb455bc"
+      },
+      {
+        "screenshotId": {
+          "_id": "683df4f41bc03a6d10225adf",
+          "uniqueID": "75d3726c-881b-42f1-b60d-187e44f26baa",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/75d3726c-881b-42f1-b60d-187e44f26baa-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683df4f41bc03a6d10225ae0"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/75d3726c-881b-42f1-b60d-187e44f26baa-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T19:01:08.764Z",
+          "createdAt": "2025-06-02T19:01:08.769Z",
+          "updatedAt": "2025-06-02T19:01:08.769Z",
+          "__v": 0
+        },
+        "_id": "683df4f51bc03a6d10225ae2"
+      },
+      {
+        "screenshotId": {
+          "_id": "683df4f51bc03a6d10225ae4",
+          "uniqueID": "d1bdb983-ffde-43cc-a2d3-a39f98974078",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/d1bdb983-ffde-43cc-a2d3-a39f98974078-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683df4f51bc03a6d10225ae5"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/d1bdb983-ffde-43cc-a2d3-a39f98974078-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-02T19:01:09.610Z",
+          "createdAt": "2025-06-02T19:01:09.611Z",
+          "updatedAt": "2025-06-02T19:01:09.611Z",
+          "__v": 0
+        },
+        "_id": "683df4f51bc03a6d10225ae7"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e81a810fc882b0c0b2b2a",
+          "uniqueID": "b5509a0f-d81a-4037-82b8-9faf36d99c81",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/b5509a0f-d81a-4037-82b8-9faf36d99c81-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e81a810fc882b0c0b2b2b"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/b5509a0f-d81a-4037-82b8-9faf36d99c81-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T05:01:28.157Z",
+          "createdAt": "2025-06-03T05:01:28.159Z",
+          "updatedAt": "2025-06-03T05:01:28.159Z",
+          "__v": 0
+        },
+        "_id": "683e81a810fc882b0c0b2b2d"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e81ac10fc882b0c0b2b2f",
+          "uniqueID": "0ccb1342-1e3a-4638-8f02-8539b46a97c5",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/0ccb1342-1e3a-4638-8f02-8539b46a97c5-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e81ac10fc882b0c0b2b30"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/0ccb1342-1e3a-4638-8f02-8539b46a97c5-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T05:01:32.478Z",
+          "createdAt": "2025-06-03T05:01:32.479Z",
+          "updatedAt": "2025-06-03T05:01:32.479Z",
+          "__v": 0
+        },
+        "_id": "683e81ac10fc882b0c0b2b32"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e9dbb1bc03a6d10225af9",
+          "uniqueID": "ac02e0b5-f128-466b-aef1-d836ec2da738",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/ac02e0b5-f128-466b-aef1-d836ec2da738-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e9dbb1bc03a6d10225afa"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/ac02e0b5-f128-466b-aef1-d836ec2da738-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T07:01:15.055Z",
+          "createdAt": "2025-06-03T07:01:15.061Z",
+          "updatedAt": "2025-06-03T07:01:15.061Z",
+          "__v": 0
+        },
+        "_id": "683e9dbb1bc03a6d10225afc"
+      },
+      {
+        "screenshotId": {
+          "_id": "683e9dc61bc03a6d10225afe",
+          "uniqueID": "79fd5101-39df-4a2f-b7a1-e98d823e6e15",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/79fd5101-39df-4a2f-b7a1-e98d823e6e15-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683e9dc61bc03a6d10225aff"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/79fd5101-39df-4a2f-b7a1-e98d823e6e15-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T07:01:26.250Z",
+          "createdAt": "2025-06-03T07:01:26.251Z",
+          "updatedAt": "2025-06-03T07:01:26.251Z",
+          "__v": 0
+        },
+        "_id": "683e9dc61bc03a6d10225b01"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f2a2c345de62b777f85f6",
+          "uniqueID": "8505f45b-0ec1-4078-bee6-5f75556f51a5",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/8505f45b-0ec1-4078-bee6-5f75556f51a5-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f2a2c345de62b777f85f7"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/8505f45b-0ec1-4078-bee6-5f75556f51a5-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T17:00:28.409Z",
+          "createdAt": "2025-06-03T17:00:28.410Z",
+          "updatedAt": "2025-06-03T17:00:28.410Z",
+          "__v": 0
+        },
+        "_id": "683f2a2c345de62b777f85f9"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f2a6c345de62b777f8600",
+          "uniqueID": "5df6e78f-2cda-4d3d-a22a-7819bc1aa33c",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/03/5df6e78f-2cda-4d3d-a22a-7819bc1aa33c-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f2a6c345de62b777f8601"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/03/5df6e78f-2cda-4d3d-a22a-7819bc1aa33c-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T17:01:32.558Z",
+          "createdAt": "2025-06-03T17:01:32.561Z",
+          "updatedAt": "2025-06-03T17:01:32.561Z",
+          "__v": 0
+        },
+        "_id": "683f2a6c345de62b777f8603"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f46961bc03a6d10225b19",
+          "uniqueID": "86ebce3a-7add-45c9-ba57-d531331785b5",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/86ebce3a-7add-45c9-ba57-d531331785b5-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f46961bc03a6d10225b1a"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/86ebce3a-7add-45c9-ba57-d531331785b5-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T19:01:42.169Z",
+          "createdAt": "2025-06-03T19:01:42.172Z",
+          "updatedAt": "2025-06-03T19:01:42.172Z",
+          "__v": 0
+        },
+        "_id": "683f46961bc03a6d10225b1c"
+      },
+      {
+        "screenshotId": {
+          "_id": "683f46a11bc03a6d10225b1e",
+          "uniqueID": "8eff99a6-10c2-4dc8-87f1-2b9e80a197dd",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/8eff99a6-10c2-4dc8-87f1-2b9e80a197dd-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683f46a11bc03a6d10225b1f"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/8eff99a6-10c2-4dc8-87f1-2b9e80a197dd-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-03T19:01:53.367Z",
+          "createdAt": "2025-06-03T19:01:53.369Z",
+          "updatedAt": "2025-06-03T19:01:53.369Z",
+          "__v": 0
+        },
+        "_id": "683f46a11bc03a6d10225b21"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fd2f0345de62b777f860b",
+          "uniqueID": "768693d4-045a-4d31-a7cf-2466dc931f6b",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/768693d4-045a-4d31-a7cf-2466dc931f6b-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fd2f0345de62b777f860c"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/768693d4-045a-4d31-a7cf-2466dc931f6b-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T05:00:32.607Z",
+          "createdAt": "2025-06-04T05:00:32.610Z",
+          "updatedAt": "2025-06-04T05:00:32.610Z",
+          "__v": 0
+        },
+        "_id": "683fd2f0345de62b777f860e"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fd2f2345de62b777f8610",
+          "uniqueID": "49cfc592-3f19-4e2e-a5e6-cbf073076f48",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/49cfc592-3f19-4e2e-a5e6-cbf073076f48-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fd2f2345de62b777f8611"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/49cfc592-3f19-4e2e-a5e6-cbf073076f48-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T05:00:34.598Z",
+          "createdAt": "2025-06-04T05:00:34.598Z",
+          "updatedAt": "2025-06-04T05:00:34.598Z",
+          "__v": 0
+        },
+        "_id": "683fd2f2345de62b777f8613"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fef3b1bc03a6d10225be4",
+          "uniqueID": "1ade9eca-e1a9-49f1-9d0e-bc595fd6f0b1",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/1ade9eca-e1a9-49f1-9d0e-bc595fd6f0b1-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fef3b1bc03a6d10225be5"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/1ade9eca-e1a9-49f1-9d0e-bc595fd6f0b1-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T07:01:15.630Z",
+          "createdAt": "2025-06-04T07:01:15.635Z",
+          "updatedAt": "2025-06-04T07:01:15.635Z",
+          "__v": 0
+        },
+        "_id": "683fef3d1bc03a6d10225be7"
+      },
+      {
+        "screenshotId": {
+          "_id": "683fef451bc03a6d10225be9",
+          "uniqueID": "7083dc4d-ca41-4ef9-850c-de7ce9826a9c",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/7083dc4d-ca41-4ef9-850c-de7ce9826a9c-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "683fef451bc03a6d10225bea"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/7083dc4d-ca41-4ef9-850c-de7ce9826a9c-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T07:01:25.792Z",
+          "createdAt": "2025-06-04T07:01:25.792Z",
+          "updatedAt": "2025-06-04T07:01:25.792Z",
+          "__v": 0
+        },
+        "_id": "683fef461bc03a6d10225bec"
+      },
+      {
+        "screenshotId": {
+          "_id": "68407bae78bb8dc953ee98a2",
+          "uniqueID": "dbdbb91f-c0c7-4514-a23a-d1068dc06b1e",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/dbdbb91f-c0c7-4514-a23a-d1068dc06b1e-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68407bae78bb8dc953ee98a3"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/dbdbb91f-c0c7-4514-a23a-d1068dc06b1e-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T17:00:30.600Z",
+          "createdAt": "2025-06-04T17:00:30.602Z",
+          "updatedAt": "2025-06-04T17:00:30.602Z",
+          "__v": 0
+        },
+        "_id": "68407bae78bb8dc953ee98a5"
+      },
+      {
+        "screenshotId": {
+          "_id": "68407bb178bb8dc953ee98ac",
+          "uniqueID": "3160a7c2-e24a-4a53-b0a9-c3d1f85898fc",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/04/3160a7c2-e24a-4a53-b0a9-c3d1f85898fc-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68407bb178bb8dc953ee98ad"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/04/3160a7c2-e24a-4a53-b0a9-c3d1f85898fc-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T17:00:33.688Z",
+          "createdAt": "2025-06-04T17:00:33.690Z",
+          "updatedAt": "2025-06-04T17:00:33.690Z",
+          "__v": 0
+        },
+        "_id": "68407bb178bb8dc953ee98af"
+      },
+      {
+        "screenshotId": {
+          "_id": "684097fe1bc03a6d10225bf9",
+          "uniqueID": "d5a214b0-f874-43c0-ac25-9f40c2374dab",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/d5a214b0-f874-43c0-ac25-9f40c2374dab-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684097fe1bc03a6d10225bfa"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/d5a214b0-f874-43c0-ac25-9f40c2374dab-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T19:01:18.431Z",
+          "createdAt": "2025-06-04T19:01:18.440Z",
+          "updatedAt": "2025-06-04T19:01:18.440Z",
+          "__v": 0
+        },
+        "_id": "684097fe1bc03a6d10225bfc"
+      },
+      {
+        "screenshotId": {
+          "_id": "684098011bc03a6d10225bfe",
+          "uniqueID": "ff2e3e4c-f7e5-4993-b9f2-c639a5d81ac9",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/ff2e3e4c-f7e5-4993-b9f2-c639a5d81ac9-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684098011bc03a6d10225bff"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/ff2e3e4c-f7e5-4993-b9f2-c639a5d81ac9-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-04T19:01:21.565Z",
+          "createdAt": "2025-06-04T19:01:21.567Z",
+          "updatedAt": "2025-06-04T19:01:21.567Z",
+          "__v": 0
+        },
+        "_id": "684098011bc03a6d10225c01"
+      },
+      {
+        "screenshotId": {
+          "_id": "6841246f058dd07ddf7d97e7",
+          "uniqueID": "ae213ab6-61ad-4a74-bfff-601bfd4fa5e8",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/ae213ab6-61ad-4a74-bfff-601bfd4fa5e8-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6841246f058dd07ddf7d97e8"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/ae213ab6-61ad-4a74-bfff-601bfd4fa5e8-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T05:00:31.605Z",
+          "createdAt": "2025-06-05T05:00:31.616Z",
+          "updatedAt": "2025-06-05T05:00:31.616Z",
+          "__v": 0
+        },
+        "_id": "6841246f058dd07ddf7d97ea"
+      },
+      {
+        "screenshotId": {
+          "_id": "68412471058dd07ddf7d97ec",
+          "uniqueID": "63b0d3a1-6425-47a5-876f-9604e2caf0d3",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/63b0d3a1-6425-47a5-876f-9604e2caf0d3-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68412471058dd07ddf7d97ed"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/63b0d3a1-6425-47a5-876f-9604e2caf0d3-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T05:00:33.323Z",
+          "createdAt": "2025-06-05T05:00:33.324Z",
+          "updatedAt": "2025-06-05T05:00:33.324Z",
+          "__v": 0
+        },
+        "_id": "68412471058dd07ddf7d97ef"
+      },
+      {
+        "screenshotId": {
+          "_id": "6841cd2953c89a510702e852",
+          "uniqueID": "3ff64fcb-cbb9-43e3-ab3c-ea34990b7ec5",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/3ff64fcb-cbb9-43e3-ab3c-ea34990b7ec5-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6841cd2953c89a510702e853"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/3ff64fcb-cbb9-43e3-ab3c-ea34990b7ec5-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T17:00:25.934Z",
+          "createdAt": "2025-06-05T17:00:25.938Z",
+          "updatedAt": "2025-06-05T17:00:25.938Z",
+          "__v": 0
+        },
+        "_id": "6841cd2953c89a510702e855"
+      },
+      {
+        "screenshotId": {
+          "_id": "6841cd2e53c89a510702e85c",
+          "uniqueID": "22619ee3-25e3-4399-8ba5-360102d5210b",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/05/22619ee3-25e3-4399-8ba5-360102d5210b-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6841cd2e53c89a510702e85d"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/05/22619ee3-25e3-4399-8ba5-360102d5210b-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-05T17:00:30.592Z",
+          "createdAt": "2025-06-05T17:00:30.596Z",
+          "updatedAt": "2025-06-05T17:00:30.596Z",
+          "__v": 0
+        },
+        "_id": "6841cd2e53c89a510702e85f"
+      },
+      {
+        "screenshotId": {
+          "_id": "684275f153c89a510702ecb0",
+          "uniqueID": "a015f88d-f0a6-4127-9937-ebd8359a5fbf",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/06/a015f88d-f0a6-4127-9937-ebd8359a5fbf-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684275f153c89a510702ecb1"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/06/a015f88d-f0a6-4127-9937-ebd8359a5fbf-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T05:00:33.255Z",
+          "createdAt": "2025-06-06T05:00:33.255Z",
+          "updatedAt": "2025-06-06T05:00:33.255Z",
+          "__v": 0
+        },
+        "_id": "684275f153c89a510702ecb3"
+      },
+      {
+        "screenshotId": {
+          "_id": "684275f353c89a510702ecb5",
+          "uniqueID": "61d12ccd-8233-44cd-9df2-65b0c5c33901",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/06/61d12ccd-8233-44cd-9df2-65b0c5c33901-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684275f353c89a510702ecb6"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/06/61d12ccd-8233-44cd-9df2-65b0c5c33901-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T05:00:35.643Z",
+          "createdAt": "2025-06-06T05:00:35.644Z",
+          "updatedAt": "2025-06-06T05:00:35.644Z",
+          "__v": 0
+        },
+        "_id": "684275f353c89a510702ecb8"
+      },
+      {
+        "screenshotId": {
+          "_id": "68431ee053c89a510702ecc5",
+          "uniqueID": "53dfb0c7-8ad1-4b91-bc3e-1b7b2fab240e",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/06/53dfb0c7-8ad1-4b91-bc3e-1b7b2fab240e-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68431ee053c89a510702ecc6"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/06/53dfb0c7-8ad1-4b91-bc3e-1b7b2fab240e-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T17:01:20.561Z",
+          "createdAt": "2025-06-06T17:01:20.563Z",
+          "updatedAt": "2025-06-06T17:01:20.563Z",
+          "__v": 0
+        },
+        "_id": "68431ee053c89a510702ecc8"
+      },
+      {
+        "screenshotId": {
+          "_id": "68431ee153c89a510702ecca",
+          "uniqueID": "1bcc94b3-b61c-4459-bdab-1f9edea2bc6c",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/06/1bcc94b3-b61c-4459-bdab-1f9edea2bc6c-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "68431ee153c89a510702eccb"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/06/1bcc94b3-b61c-4459-bdab-1f9edea2bc6c-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-06T17:01:21.841Z",
+          "createdAt": "2025-06-06T17:01:21.842Z",
+          "updatedAt": "2025-06-06T17:01:21.842Z",
+          "__v": 0
+        },
+        "_id": "68431ee153c89a510702eccd"
+      },
+      {
+        "screenshotId": {
+          "_id": "6843c80353c89a510702ecd5",
+          "uniqueID": "b4c88e9d-7b1a-4e0e-9d36-48e4aa3e0268",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/07/b4c88e9d-7b1a-4e0e-9d36-48e4aa3e0268-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6843c80353c89a510702ecd6"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/07/b4c88e9d-7b1a-4e0e-9d36-48e4aa3e0268-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T05:02:59.921Z",
+          "createdAt": "2025-06-07T05:02:59.925Z",
+          "updatedAt": "2025-06-07T05:02:59.925Z",
+          "__v": 0
+        },
+        "_id": "6843c80353c89a510702ecd8"
+      },
+      {
+        "screenshotId": {
+          "_id": "6843c80553c89a510702ecda",
+          "uniqueID": "fbb72480-860c-4d5a-a764-b77b501ec957",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/07/fbb72480-860c-4d5a-a764-b77b501ec957-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6843c80553c89a510702ecdb"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/07/fbb72480-860c-4d5a-a764-b77b501ec957-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T05:03:01.418Z",
+          "createdAt": "2025-06-07T05:03:01.419Z",
+          "updatedAt": "2025-06-07T05:03:01.419Z",
+          "__v": 0
+        },
+        "_id": "6843c80553c89a510702ecdd"
+      },
+      {
+        "screenshotId": {
+          "_id": "684470c053c89a510702ecea",
+          "uniqueID": "ee452130-fe77-4a4e-a65c-af62aef4138a",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/07/ee452130-fe77-4a4e-a65c-af62aef4138a-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684470c053c89a510702eceb"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/07/ee452130-fe77-4a4e-a65c-af62aef4138a-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T17:02:56.624Z",
+          "createdAt": "2025-06-07T17:02:56.629Z",
+          "updatedAt": "2025-06-07T17:02:56.629Z",
+          "__v": 0
+        },
+        "_id": "684470c053c89a510702eced"
+      },
+      {
+        "screenshotId": {
+          "_id": "684470c253c89a510702ecef",
+          "uniqueID": "31085fe3-cac2-49a0-b069-17cc8458dcaf",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/07/31085fe3-cac2-49a0-b069-17cc8458dcaf-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "684470c253c89a510702ecf0"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/07/31085fe3-cac2-49a0-b069-17cc8458dcaf-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-07T17:02:58.156Z",
+          "createdAt": "2025-06-07T17:02:58.157Z",
+          "updatedAt": "2025-06-07T17:02:58.157Z",
+          "__v": 0
+        },
+        "_id": "684470c253c89a510702ecf2"
+      },
+      {
+        "screenshotId": {
+          "_id": "6845198f53c89a510702ecff",
+          "uniqueID": "aee88bf7-439f-4dcb-b621-3b60e4d8f371",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/08/aee88bf7-439f-4dcb-b621-3b60e4d8f371-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6845198f53c89a510702ed00"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/08/aee88bf7-439f-4dcb-b621-3b60e4d8f371-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-08T05:03:11.897Z",
+          "createdAt": "2025-06-08T05:03:11.902Z",
+          "updatedAt": "2025-06-08T05:03:11.902Z",
+          "__v": 0
+        },
+        "_id": "6845198f53c89a510702ed02"
+      },
+      {
+        "screenshotId": {
+          "_id": "6845199153c89a510702ed04",
+          "uniqueID": "af6573fe-b8f8-414c-94a4-ed0590f13265",
+          "domain_name": "www.dawn.com",
+          "screenshot_url": "https://webshotbuzz.bucket.eventassay.com/webshotbuzz/sources/www.dawn.com/2025/06/08/af6573fe-b8f8-414c-94a4-ed0590f13265-www.dawn.com-320x240.png",
+          "original_url": "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+          "screenshot_details": {
+            "width": 320,
+            "height": 240,
+            "full_size": true,
+            "darkmode": false,
+            "scale": 5,
+            "format": "png",
+            "script": [],
+            "_id": "6845199153c89a510702ed05"
+          },
+          "path_reference": "webshotbuzz/sources/www.dawn.com/2025/06/08/af6573fe-b8f8-414c-94a4-ed0590f13265-www.dawn.com-320x240.png",
+          "success": true,
+          "publish_date": "2025-06-08T05:03:13.275Z",
+          "createdAt": "2025-06-08T05:03:13.276Z",
+          "updatedAt": "2025-06-08T05:03:13.276Z",
+          "__v": 0
+        },
+        "_id": "6845199153c89a510702ed07"
+      }
+    ],
+    "__v": 0,
+    "pdfUrls": [],
+    "imageUrls": [
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source",
+      "https://www.dawn.com/news/1905892/students-and-civil-society-march-in-karachi-against-canals-project-warn-of-looming-water-wars",
+      "https://www.dawn.com/news/1905917/at-least-24-killed-in-occupied-kashmir-gunmen-attack-on-tourists-police-source"
+    ]
+  }
+]

@@ -1,0 +1,2029 @@
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 2,
+      "relation": "eq"
+    },
+    "max_score": 1,
+    "hits": [
+      {
+        "_index": "mediacloud_content_tree_classification",
+        "_type": "_doc",
+        "_id": "3JhjBJUB4_G4eAh6AgNJ",
+        "_score": 1,
+        "_source": {
+          "projectName": "UH Test2",
+          "createdAt": "2025-02-14T12:15:51.584Z",
+          "tree": {
+            "id": 1,
+            "color": "hsl(244.89502934036202, 100%, 50%)",
+            "name": "UnitedHealth Group Incorporated",
+            "children": [
+              {
+                "id": 2,
+                "name": "United HealthCare Services, Inc.",
+                "color": "hsl(53.954675841984205, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 3,
+                    "name": "UnitedHealthcare, Inc.",
+                    "color": "hsl(138.09672380333205, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 36,
+                        "name": "United HealthCare of Alabama, Inc.",
+                        "color": "hsl(287.9129305362316, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 4,
+                        "name": "United HealthCare of Arizona, Inc.",
+                        "color": "hsl(7.431035228571181, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 37,
+                            "name": "Arizona Physicians IPA, Inc.",
+                            "color": "hsl(129.9089348735652, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 38,
+                        "name": "United HealthCare of Arkansas, Inc.",
+                        "color": "hsl(103.20822989064584, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 39,
+                        "name": "United HealthCare of Colorado, Inc.",
+                        "color": "hsl(302.66054071750625, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 40,
+                        "name": "United HealthCare of Florida, Inc.",
+                        "color": "hsl(322.74830033708514, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 41,
+                        "name": "United HealthCare of Georgia, Inc.",
+                        "color": "hsl(172.45137469742943, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 42,
+                        "name": "UnitedHealthcare of Illinois, Inc.",
+                        "color": "hsl(23.655906012086927, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 43,
+                        "name": "United HealthCare of Louisiana, Inc.",
+                        "color": "hsl(222.54305164888027, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 44,
+                        "name": "UnitedHealthcare of the Mid-Atlantic, Inc.",
+                        "color": "hsl(47.20501972622991, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 45,
+                        "name": "United HealthCare of the Midlands, Inc.",
+                        "color": "hsl(213.1442995789834, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 46,
+                        "name": "United HealthCare of the Midwest, Inc.",
+                        "color": "hsl(318.5800551044555, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 47,
+                        "name": "United HealthCare of Mississippi, Inc.",
+                        "color": "hsl(268.58618816431846, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 48,
+                        "name": "United HealthCare of Nevada, Inc.",
+                        "color": "hsl(315.96691435068374, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 49,
+                        "name": "UnitedHealthcare of New Jersey, Inc.",
+                        "color": "hsl(27.064231502798933, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 50,
+                        "name": "UnitedHealthcare of New York, Inc.",
+                        "color": "hsl(61.41262340007644, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 51,
+                        "name": "UnitedHealthcare of North Carolina, Inc.",
+                        "color": "hsl(205.2181146546934, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 52,
+                        "name": "United HealthCare of Tennessee, Inc.",
+                        "color": "hsl(5.946639524656616, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 53,
+                        "name": "United HealthCare of Texas, Inc.",
+                        "color": "hsl(294.5496054303142, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 54,
+                        "name": "United HealthCare of Utah",
+                        "color": "hsl(55.114843965540246, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 55,
+                        "name": "UnitedHealthcare of Wisconsin, Inc.",
+                        "color": "hsl(317.54157937824107, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 5,
+                        "name": "Midwest Security Holding, Inc.",
+                        "color": "hsl(221.98735811312133, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 56,
+                            "name": "Midwest Security Administrators, Inc.",
+                            "color": "hsl(205.17400915866025, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 57,
+                            "name": "Midwest Security Life Insurance Company",
+                            "color": "hsl(179.5021584694084, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 58,
+                            "name": "Midwest Security Care, Inc.",
+                            "color": "hsl(77.41798705897997, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 59,
+                    "name": "Unified Limited",
+                    "color": "hsl(168.58058083048402, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 60,
+                    "name": "UnitedHealthcare of New England, Inc.",
+                    "color": "hsl(185.5052988834129, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 61,
+                    "name": "United HealthCare of Ohio, Inc.",
+                    "color": "hsl(54.32043022923894, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 62,
+                    "name": "United HealthCare of Oregon, Inc.",
+                    "color": "hsl(116.15950128658712, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 63,
+                    "name": "United HealthCare Plans of Puerto Rico, Inc.",
+                    "color": "hsl(42.08490715529145, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 64,
+                    "name": "UnitedHealth Advantage LLC",
+                    "color": "hsl(247.05397560536517, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 65,
+                    "name": "UnitedHealth Networks, Inc.",
+                    "color": "hsl(215.7560850056025, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 66,
+                    "name": "UnitedHealth Capital, LLC",
+                    "color": "hsl(197.24191454316855, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 67,
+                    "name": "Commonwealth Physicians Services Corporation",
+                    "color": "hsl(150.44310805343306, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 68,
+                    "name": "United HealthCare of Washington, Inc.",
+                    "color": "hsl(75.827586313434, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 6,
+                    "name": "UnitedHealth Financial Services, Inc.",
+                    "color": "hsl(153.03526792454832, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 69,
+                        "name": "Exante Bank, Inc.",
+                        "color": "hsl(125.05428344960002, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 70,
+                    "name": "United HealthCare of Kentucky, Ltd.",
+                    "color": "hsl(127.10359516112709, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 7,
+                    "name": "Specialized Care Services, Inc.",
+                    "color": "hsl(354.40130686190855, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 71,
+                        "name": "Optum Group, LLC",
+                        "color": "hsl(352.1400272200836, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 8,
+                        "name": "Coordinated Vision Care, Inc.",
+                        "color": "hsl(299.5223159937789, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 72,
+                            "name": "Coordinated Vision Care of New York, IPA, Inc.",
+                            "color": "hsl(64.10363724642576, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 73,
+                        "name": "Unimerica Insurance Company",
+                        "color": "hsl(135.7927151369709, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 9,
+                        "name": "United Resource Networks, Inc.",
+                        "color": "hsl(241.13470603508387, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 74,
+                            "name": "Specialty Resource Services, Inc.",
+                            "color": "hsl(329.4346675091482, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 10,
+                        "name": "National Benefit Resources, Inc.",
+                        "color": "hsl(129.20119735752445, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 75,
+                            "name": "Stop-Loss Life Reinsurance Company",
+                            "color": "hsl(60.01395917544798, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 11,
+                        "name": "Spectera, Inc.",
+                        "color": "hsl(109.10750932446555, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 76,
+                            "name": "Spectera Vision Services of California, Inc.",
+                            "color": "hsl(236.14484681903866, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 77,
+                            "name": "Spectera Vision Services of Florida, Inc.",
+                            "color": "hsl(359.0230786588162, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 78,
+                            "name": "Spectera Insurance Company",
+                            "color": "hsl(119.51854913225776, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 79,
+                            "name": "Spectera Eyecare of North Carolina, Inc.",
+                            "color": "hsl(35.83206789678097, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 80,
+                            "name": "Spectera Insurance Company, Inc.",
+                            "color": "hsl(95.29803038300332, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 81,
+                            "name": "Spectera Vision, Inc.",
+                            "color": "hsl(256.51264823209294, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 82,
+                            "name": "Group Vision Associates, Inc.",
+                            "color": "hsl(247.29063119971153, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 12,
+                    "name": "ACN Group, Inc.",
+                    "color": "hsl(17.9060875882144, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 83,
+                        "name": "Managed Physical Network, Inc.",
+                        "color": "hsl(341.62267621495226, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 84,
+                        "name": "ACN Group IPA of New York, Inc.",
+                        "color": "hsl(321.2969299341765, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 13,
+                        "name": "ACN Group of California, Inc.",
+                        "color": "hsl(116.73639987299585, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 85,
+                            "name": "Preferred Chiropractors of California",
+                            "color": "hsl(297.61368058116335, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 86,
+                            "name": "Sierra Chiropractic, Inc.",
+                            "color": "hsl(248.20278986952366, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 14,
+                    "name": "Dental Benefit Providers, Inc.",
+                    "color": "hsl(107.47217501037275, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 87,
+                        "name": "Dental Benefit Providers of California, Inc.",
+                        "color": "hsl(261.0507462035014, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 88,
+                        "name": "Dental Benefit Providers of Illinois, Inc.",
+                        "color": "hsl(340.3877748153987, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 89,
+                        "name": "Dental Benefit Providers of New Jersey, Inc.",
+                        "color": "hsl(37.72109920938306, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 90,
+                        "name": "Dental Insurance Company of America",
+                        "color": "hsl(96.38866452425087, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 91,
+                        "name": "DBP-KAI, Inc.",
+                        "color": "hsl(251.422545038107, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 92,
+                        "name": "Dental Benefit Providers of Maryland, Inc.",
+                        "color": "hsl(356.1352176040266, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 15,
+                    "name": "United Behavioral Health",
+                    "color": "hsl(264.6224048897956, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 93,
+                        "name": "U.S. Behavioral Health Plan, California",
+                        "color": "hsl(116.44791455497555, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 94,
+                        "name": "Behavioral Health Administrators",
+                        "color": "hsl(173.61327771646012, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 95,
+                        "name": "United Behavioral Health of New York, I.P.A., Inc.",
+                        "color": "hsl(30.291205006581432, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 96,
+                        "name": "Working Solutions, Inc.",
+                        "color": "hsl(302.6254774665034, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 16,
+                    "name": "Unimerica, Inc.",
+                    "color": "hsl(95.18059033505449, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 17,
+                        "name": "United HealthCare Insurance Company",
+                        "color": "hsl(320.7041547661382, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 97,
+                            "name": "Clarite, LLC",
+                            "color": "hsl(237.3154618293815, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 98,
+                            "name": "United HealthCare Insurance Company of Illinois",
+                            "color": "hsl(123.90681615891292, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 99,
+                            "name": "United HealthCare Insurance Company of New York",
+                            "color": "hsl(245.3309027089001, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 100,
+                            "name": "United HealthCare Insurance Company of Ohio",
+                            "color": "hsl(175.64819274459902, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 101,
+                            "name": "United HealthCare Life Insurance Company of New York",
+                            "color": "hsl(62.676915789424186, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 102,
+                            "name": "United HealthCare Products, LLC",
+                            "color": "hsl(151.71828315133607, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 103,
+                            "name": "United HealthCare Service LLC",
+                            "color": "hsl(26.413121290015766, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 104,
+                            "name": "United HealthCare Alliance LLC",
+                            "color": "hsl(67.4632790199075, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 18,
+                    "name": "Uniprise, Inc.",
+                    "color": "hsl(349.3482729849222, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 105,
+                        "name": "United HealthCare (Ireland) Limited",
+                        "color": "hsl(231.3406755743505, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 106,
+                        "name": "Charter Oak HealthCare Services, Inc.",
+                        "color": "hsl(181.24925964490353, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 19,
+                    "name": "Ovations, Inc.",
+                    "color": "hsl(255.49772799515372, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 107,
+                        "name": "EverCare of New York, IPA, Inc.",
+                        "color": "hsl(103.20897753183719, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 108,
+                        "name": "Optage, LLC",
+                        "color": "hsl(5.910471691757122, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 20,
+                        "name": "Lifemark Corporation",
+                        "color": "hsl(303.9182531758987, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 109,
+                            "name": "Arizona Health Concepts, Inc.",
+                            "color": "hsl(234.10824442400164, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 110,
+                            "name": "Evercare at Home, Inc.",
+                            "color": "hsl(74.54070492114946, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 111,
+                            "name": "Evercare of Arizona, Inc.",
+                            "color": "hsl(3.5711934154369995, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 112,
+                            "name": "Evercare Connections, Inc.",
+                            "color": "hsl(21.827096799403442, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 21,
+                            "name": "Collaborative Solutions, Inc.",
+                            "color": "hsl(315.74706721669156, 100%, 50%)",
+                            "children": [
+                              {
+                                "id": 113,
+                                "name": "Lifemark Government Services, LLC",
+                                "color": "hsl(94.75796728170609, 100%, 50%)",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": 114,
+                            "name": "Lifemark New York, Inc.",
+                            "color": "hsl(128.82911555948257, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 115,
+                            "name": "Lifemark at Home NY, Inc.",
+                            "color": "hsl(129.17382412274839, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 116,
+                            "name": "MCS HP New York, LLC",
+                            "color": "hsl(253.9682310041415, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "name": "Evercare of Texas, L.L.C.",
+                            "color": "hsl(199.2513679435392, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 118,
+                            "name": "Lifemark Healthplans of Delaware, Inc.",
+                            "color": "hsl(56.93184189486629, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 22,
+                "name": "AmeriChoice Corporation",
+                "color": "hsl(13.260612818000883, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 23,
+                    "name": "AmeriChoice Health Services, Inc.",
+                    "color": "hsl(242.85422315152977, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 119,
+                        "name": "AmeriChoice Alliance, Inc.",
+                        "color": "hsl(336.4571267284744, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 120,
+                    "name": "AmeriChoice of New Jersey, Inc.",
+                    "color": "hsl(271.89288899181906, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 121,
+                    "name": "AmeriChoice of New York, Inc.",
+                    "color": "hsl(12.029992850884774, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 122,
+                    "name": "AmeriChoice of Pennsylvania, Inc.",
+                    "color": "hsl(70.93498633761521, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 24,
+                    "name": "Information Network Corporation",
+                    "color": "hsl(20.15266824346373, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 123,
+                        "name": "Revolution Health Systems, Inc.",
+                        "color": "hsl(193.4656209391272, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 25,
+                "name": "Ingenix, Inc.",
+                "color": "hsl(274.03495516414824, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 26,
+                    "name": "Aperture Credentialing Holdings, Inc.",
+                    "color": "hsl(152.08069985127509, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 124,
+                        "name": "Aperture Credentialing, Inc.",
+                        "color": "hsl(51.409558619007555, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 27,
+                    "name": "Ingenix Pharmaceutical Services, Inc.",
+                    "color": "hsl(143.93412423329895, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 125,
+                        "name": "Ingenix International (Canada), Inc.",
+                        "color": "hsl(166.99374118320657, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 126,
+                        "name": "Ingenix Services, Inc.",
+                        "color": "hsl(199.01336919712153, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 127,
+                        "name": "Ingenix Pharmaceutical Services (Deutschland) GmbH",
+                        "color": "hsl(42.52026113280688, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 128,
+                        "name": "Ingenix International (Hong Kong) Limited",
+                        "color": "hsl(146.8833439449047, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 129,
+                        "name": "Ingenix Pharmaceutical Services d.o.o.",
+                        "color": "hsl(262.3012790659105, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 28,
+                        "name": "Ingenix Pharmaceutical Services Holdings, Inc.",
+                        "color": "hsl(345.9091395055171, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 29,
+                            "name": "ClinPharm International Limited",
+                            "color": "hsl(137.5863439587625, 100%, 50%)",
+                            "children": [
+                              {
+                                "id": 30,
+                                "name": "Ingenix Pharmaceutical Services (UK) Limited",
+                                "color": "hsl(273.937325736402, 100%, 50%)",
+                                "children": [
+                                  {
+                                    "id": 130,
+                                    "name": "Ingenix Pharmaceutical Services (Spain) SL",
+                                    "color": "hsl(251.88968450182833, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 131,
+                                    "name": "Ingenix Pharmaceutical Services (Australia) Pty Ltd",
+                                    "color": "hsl(99.74762888919574, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 132,
+                                    "name": "Ingenix International (Italy) S.r.l.",
+                                    "color": "hsl(318.50532926720257, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 133,
+                                    "name": "Ingenix Pharmaceutical Services (France) SARL",
+                                    "color": "hsl(305.92316817425996, 100%, 50%)",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "id": 134,
+                            "name": "CT Management, Inc.",
+                            "color": "hsl(149.35498177580413, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 135,
+                            "name": "ICT (UK) Limited",
+                            "color": "hsl(235.71463445463428, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 136,
+                            "name": "Ingenix International (Netherlands) BV",
+                            "color": "hsl(239.3162328695304, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 137,
+                            "name": "Ingenix Pharmaceutical Services (Sweden) AB",
+                            "color": "hsl(87.5111761663595, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 138,
+                            "name": "Ingenix Pharmaceutical Services de Argentina S.R.L.",
+                            "color": "hsl(307.96228301219503, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 139,
+                            "name": "Ingenix Pharmaceutical Services, LLC",
+                            "color": "hsl(157.93209658717885, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 140,
+                            "name": "Ingenix International (Czech Republic), s.r.o.",
+                            "color": "hsl(184.66177211876516, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 141,
+                            "name": "Worldwide Clinical Trials, SL",
+                            "color": "hsl(283.93603836498687, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 142,
+                            "name": "Ingenix International (Hungary) Ltd.",
+                            "color": "hsl(97.60631826408479, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 143,
+                            "name": "Ingenix Pharmaceutical Services (RSA) Proprietary Limited",
+                            "color": "hsl(13.248504200803009, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 144,
+                            "name": "Ingenix International (Finland) Oy",
+                            "color": "hsl(29.648938808207, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 145,
+                            "name": "Ingenix International (UK) Limited",
+                            "color": "hsl(46.33502067966098, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 146,
+                    "name": "Reden & Anders, Ltd.",
+                    "color": "hsl(184.7310610969112, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 147,
+                    "name": "Subrogation Advantage, Ltd.",
+                    "color": "hsl(272.2414848935134, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 148,
+                    "name": "GeoAccess, Inc.",
+                    "color": "hsl(77.78309408336683, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 31,
+                    "name": "Ingenix Publishing, Inc.",
+                    "color": "hsl(285.258002812018, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 149,
+                        "name": "Ingenix Health Intelligence, LLC",
+                        "color": "hsl(59.17072571248461, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 32,
+                "name": "UnitedHealthcare International Asia, LLC",
+                "color": "hsl(146.8227281738086, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 150,
+                    "name": "UnitedHealthcare International Malaysia Sdn. Bhd.",
+                    "color": "hsl(87.40192590773529, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 151,
+                    "name": "UnitedHealthcare Asia Limited",
+                    "color": "hsl(143.24958235316433, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 152,
+                "name": "Philam Care Health Systems, Inc.",
+                "color": "hsl(292.7704330192113, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 33,
+                "name": "AIG United HealthCare LLC",
+                "color": "hsl(323.39558513344787, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 153,
+                    "name": "AIA United HealthCare Limited",
+                    "color": "hsl(217.15883815351438, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 154,
+                "name": "H&W Indemnity, Ltd.",
+                "color": "hsl(137.24254635070378, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 155,
+                "name": "UHC International Holdings, Inc.",
+                "color": "hsl(179.36440304363822, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 156,
+                "name": "UHC International Services, Inc.",
+                "color": "hsl(106.61091336458719, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 157,
+                "name": "UnitedHealthcare International, Inc.",
+                "color": "hsl(261.904215857634, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 34,
+                "name": "United Healthcare International Mauritius Limited",
+                "color": "hsl(70.13331773958495, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 158,
+                    "name": "United Healthcare India (Private) Limited",
+                    "color": "hsl(42.32167850753243, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 159,
+                    "name": "Aspire Global Support Services Private Limited",
+                    "color": "hsl(353.3215497574002, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 35,
+                "name": "UnitedHealth Group Finance Company, Inc.",
+                "color": "hsl(291.96870129649204, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 160,
+                    "name": "UnitedHealth Group International, LLC",
+                    "color": "hsl(237.6937506146016, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "_index": "mediacloud_content_tree_classification",
+        "_type": "_doc",
+        "_id": "hI6FFpcBqM9NRWym-rLr",
+        "_score": 1,
+        "_source": {
+          "projectName": "Tree Drwa test 28/5/25",
+          "createdAt": "2025-05-28T10:52:48.740Z",
+          "tree": {
+            "id": 1,
+            "color": "hsl(295.73297750235383, 100%, 50%)",
+            "name": "UnitedHealth Group Incorporated",
+            "children": [
+              {
+                "id": 2,
+                "name": "United HealthCare Services, Inc.",
+                "color": "hsl(282.37100691426, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 3,
+                    "name": "UnitedHealthcare, Inc.",
+                    "color": "hsl(75.27100234328203, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 36,
+                        "name": "United HealthCare of Alabama, Inc.",
+                        "color": "hsl(150.06601497296055, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 4,
+                        "name": "United HealthCare of Arizona, Inc.",
+                        "color": "hsl(234.68303100026472, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 37,
+                            "name": "Arizona Physicians IPA, Inc.",
+                            "color": "hsl(249.42627618800972, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 38,
+                        "name": "United HealthCare of Arkansas, Inc.",
+                        "color": "hsl(179.70609031919236, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 39,
+                        "name": "United HealthCare of Colorado, Inc.",
+                        "color": "hsl(159.08133379931655, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 40,
+                        "name": "United HealthCare of Florida, Inc.",
+                        "color": "hsl(244.53311795196905, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 41,
+                        "name": "United HealthCare of Georgia, Inc.",
+                        "color": "hsl(343.47442356651584, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 42,
+                        "name": "UnitedHealthcare of Illinois, Inc.",
+                        "color": "hsl(76.24436347336594, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 43,
+                        "name": "United HealthCare of Louisiana, Inc.",
+                        "color": "hsl(234.83539843300306, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 44,
+                        "name": "UnitedHealthcare of the Mid-Atlantic, Inc.",
+                        "color": "hsl(119.62131955936749, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 45,
+                        "name": "United HealthCare of the Midlands, Inc.",
+                        "color": "hsl(249.15109323065425, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 46,
+                        "name": "United HealthCare of the Midwest, Inc.",
+                        "color": "hsl(66.29921980034621, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 47,
+                        "name": "United HealthCare of Mississippi, Inc.",
+                        "color": "hsl(82.46353525869603, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 48,
+                        "name": "United HealthCare of Nevada, Inc.",
+                        "color": "hsl(259.8194794242379, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 49,
+                        "name": "UnitedHealthcare of New Jersey, Inc.",
+                        "color": "hsl(288.96524801719806, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 50,
+                        "name": "UnitedHealthcare of New York, Inc.",
+                        "color": "hsl(305.13559384881034, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 51,
+                        "name": "UnitedHealthcare of North Carolina, Inc.",
+                        "color": "hsl(341.58266132027245, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 52,
+                        "name": "United HealthCare of Tennessee, Inc.",
+                        "color": "hsl(197.20543308888813, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 53,
+                        "name": "United HealthCare of Texas, Inc.",
+                        "color": "hsl(142.4977014969169, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 54,
+                        "name": "United HealthCare of Utah",
+                        "color": "hsl(319.45315532988496, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 55,
+                        "name": "UnitedHealthcare of Wisconsin, Inc.",
+                        "color": "hsl(94.9302766841424, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 5,
+                        "name": "Midwest Security Holding, Inc.",
+                        "color": "hsl(280.43655704278353, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 56,
+                            "name": "Midwest Security Administrators, Inc.",
+                            "color": "hsl(139.42478251273457, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 57,
+                            "name": "Midwest Security Life Insurance Company",
+                            "color": "hsl(72.28989274181019, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 58,
+                            "name": "Midwest Security Care, Inc.",
+                            "color": "hsl(107.28943817915776, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 59,
+                    "name": "Unified Limited",
+                    "color": "hsl(9.627391278439568, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 60,
+                    "name": "UnitedHealthcare of New England, Inc.",
+                    "color": "hsl(173.14973233828167, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 61,
+                    "name": "United HealthCare of Ohio, Inc.",
+                    "color": "hsl(336.3272770012139, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 62,
+                    "name": "United HealthCare of Oregon, Inc.",
+                    "color": "hsl(94.57648548561659, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 63,
+                    "name": "United HealthCare Plans of Puerto Rico, Inc.",
+                    "color": "hsl(2.783432493269924, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 64,
+                    "name": "UnitedHealth Advantage LLC",
+                    "color": "hsl(116.92157087110098, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 65,
+                    "name": "UnitedHealth Networks, Inc.",
+                    "color": "hsl(297.69080424467944, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 66,
+                    "name": "UnitedHealth Capital, LLC",
+                    "color": "hsl(312.5525109009717, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 67,
+                    "name": "Commonwealth Physicians Services Corporation",
+                    "color": "hsl(308.01539210274416, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 68,
+                    "name": "United HealthCare of Washington, Inc.",
+                    "color": "hsl(341.14861828071173, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 6,
+                    "name": "UnitedHealth Financial Services, Inc.",
+                    "color": "hsl(246.15939012678993, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 69,
+                        "name": "Exante Bank, Inc.",
+                        "color": "hsl(205.6846967026258, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 70,
+                    "name": "United HealthCare of Kentucky, Ltd.",
+                    "color": "hsl(177.1097053315177, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 7,
+                    "name": "Specialized Care Services, Inc.",
+                    "color": "hsl(177.44428691482418, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 71,
+                        "name": "Optum Group, LLC",
+                        "color": "hsl(47.886963792413596, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 8,
+                        "name": "Coordinated Vision Care, Inc.",
+                        "color": "hsl(22.481363848422227, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 72,
+                            "name": "Coordinated Vision Care of New York, IPA, Inc.",
+                            "color": "hsl(146.05922035460523, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 73,
+                        "name": "Unimerica Insurance Company",
+                        "color": "hsl(120.14486386915857, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 9,
+                        "name": "United Resource Networks, Inc.",
+                        "color": "hsl(260.69683511425245, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 74,
+                            "name": "Specialty Resource Services, Inc.",
+                            "color": "hsl(359.99948835963505, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 10,
+                        "name": "National Benefit Resources, Inc.",
+                        "color": "hsl(331.21885340185366, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 75,
+                            "name": "Stop-Loss Life Reinsurance Company",
+                            "color": "hsl(293.1718296643687, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": 11,
+                        "name": "Spectera, Inc.",
+                        "color": "hsl(162.00230387587902, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 76,
+                            "name": "Spectera Vision Services of California, Inc.",
+                            "color": "hsl(209.64369731590097, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 77,
+                            "name": "Spectera Vision Services of Florida, Inc.",
+                            "color": "hsl(115.40213745013989, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 78,
+                            "name": "Spectera Insurance Company",
+                            "color": "hsl(316.97673010640517, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 79,
+                            "name": "Spectera Eyecare of North Carolina, Inc.",
+                            "color": "hsl(215.87903742842127, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 80,
+                            "name": "Spectera Insurance Company, Inc.",
+                            "color": "hsl(230.52212572328918, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 81,
+                            "name": "Spectera Vision, Inc.",
+                            "color": "hsl(32.431176163544144, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 82,
+                            "name": "Group Vision Associates, Inc.",
+                            "color": "hsl(178.19960648551225, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 12,
+                    "name": "ACN Group, Inc.",
+                    "color": "hsl(8.430823359119675, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 83,
+                        "name": "Managed Physical Network, Inc.",
+                        "color": "hsl(238.023168484509, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 84,
+                        "name": "ACN Group IPA of New York, Inc.",
+                        "color": "hsl(273.9064735610061, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 13,
+                        "name": "ACN Group of California, Inc.",
+                        "color": "hsl(124.32086860672716, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 85,
+                            "name": "Preferred Chiropractors of California",
+                            "color": "hsl(207.77897515201096, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 86,
+                            "name": "Sierra Chiropractic, Inc.",
+                            "color": "hsl(355.6602809167092, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 14,
+                    "name": "Dental Benefit Providers, Inc.",
+                    "color": "hsl(274.9957183343721, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 87,
+                        "name": "Dental Benefit Providers of California, Inc.",
+                        "color": "hsl(155.99952157329784, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 88,
+                        "name": "Dental Benefit Providers of Illinois, Inc.",
+                        "color": "hsl(270.2719728630046, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 89,
+                        "name": "Dental Benefit Providers of New Jersey, Inc.",
+                        "color": "hsl(35.60405947288317, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 90,
+                        "name": "Dental Insurance Company of America",
+                        "color": "hsl(209.09554355479096, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 91,
+                        "name": "DBP-KAI, Inc.",
+                        "color": "hsl(79.6480768792806, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 92,
+                        "name": "Dental Benefit Providers of Maryland, Inc.",
+                        "color": "hsl(249.96098541536583, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 15,
+                    "name": "United Behavioral Health",
+                    "color": "hsl(30.950530067533588, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 93,
+                        "name": "U.S. Behavioral Health Plan, California",
+                        "color": "hsl(190.07099226625246, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 94,
+                        "name": "Behavioral Health Administrators",
+                        "color": "hsl(302.0602632896473, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 95,
+                        "name": "United Behavioral Health of New York, I.P.A., Inc.",
+                        "color": "hsl(286.2838241083264, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 96,
+                        "name": "Working Solutions, Inc.",
+                        "color": "hsl(36.279946141400046, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 16,
+                    "name": "Unimerica, Inc.",
+                    "color": "hsl(66.42969087841242, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 17,
+                        "name": "United HealthCare Insurance Company",
+                        "color": "hsl(166.84826021951267, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 97,
+                            "name": "Clarite, LLC",
+                            "color": "hsl(281.0071686029144, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 98,
+                            "name": "United HealthCare Insurance Company of Illinois",
+                            "color": "hsl(20.816506102754182, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 99,
+                            "name": "United HealthCare Insurance Company of New York",
+                            "color": "hsl(133.29435509761166, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 100,
+                            "name": "United HealthCare Insurance Company of Ohio",
+                            "color": "hsl(344.08564466951964, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 101,
+                            "name": "United HealthCare Life Insurance Company of New York",
+                            "color": "hsl(171.8229881404588, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 102,
+                            "name": "United HealthCare Products, LLC",
+                            "color": "hsl(348.9360149880383, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 103,
+                            "name": "United HealthCare Service LLC",
+                            "color": "hsl(61.74799906255888, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 104,
+                            "name": "United HealthCare Alliance LLC",
+                            "color": "hsl(286.67231486446366, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 18,
+                    "name": "Uniprise, Inc.",
+                    "color": "hsl(134.89776489951785, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 105,
+                        "name": "United HealthCare (Ireland) Limited",
+                        "color": "hsl(99.54663952803057, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 106,
+                        "name": "Charter Oak HealthCare Services, Inc.",
+                        "color": "hsl(339.20081691073557, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 19,
+                    "name": "Ovations, Inc.",
+                    "color": "hsl(301.55790056944426, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 107,
+                        "name": "EverCare of New York, IPA, Inc.",
+                        "color": "hsl(209.1880860864225, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 108,
+                        "name": "Optage, LLC",
+                        "color": "hsl(48.75575246186624, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 20,
+                        "name": "Lifemark Corporation",
+                        "color": "hsl(87.34888457106757, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 109,
+                            "name": "Arizona Health Concepts, Inc.",
+                            "color": "hsl(180.44080980341178, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 110,
+                            "name": "Evercare at Home, Inc.",
+                            "color": "hsl(257.66304174788587, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 111,
+                            "name": "Evercare of Arizona, Inc.",
+                            "color": "hsl(295.3724911884942, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 112,
+                            "name": "Evercare Connections, Inc.",
+                            "color": "hsl(309.355591334242, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 21,
+                            "name": "Collaborative Solutions, Inc.",
+                            "color": "hsl(233.55649081966308, 100%, 50%)",
+                            "children": [
+                              {
+                                "id": 113,
+                                "name": "Lifemark Government Services, LLC",
+                                "color": "hsl(322.0275849438906, 100%, 50%)",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": 114,
+                            "name": "Lifemark New York, Inc.",
+                            "color": "hsl(273.21888695910025, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 115,
+                            "name": "Lifemark at Home NY, Inc.",
+                            "color": "hsl(305.07951707423206, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 116,
+                            "name": "MCS HP New York, LLC",
+                            "color": "hsl(63.90627842600501, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "name": "Evercare of Texas, L.L.C.",
+                            "color": "hsl(92.92702891535035, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 118,
+                            "name": "Lifemark Healthplans of Delaware, Inc.",
+                            "color": "hsl(37.68861835657632, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 22,
+                "name": "AmeriChoice Corporation",
+                "color": "hsl(124.05701652857748, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 23,
+                    "name": "AmeriChoice Health Services, Inc.",
+                    "color": "hsl(63.938688858817756, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 119,
+                        "name": "AmeriChoice Alliance, Inc.",
+                        "color": "hsl(110.46552230112013, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 120,
+                    "name": "AmeriChoice of New Jersey, Inc.",
+                    "color": "hsl(311.0658348332569, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 121,
+                    "name": "AmeriChoice of New York, Inc.",
+                    "color": "hsl(162.19230464652853, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 122,
+                    "name": "AmeriChoice of Pennsylvania, Inc.",
+                    "color": "hsl(271.54123744746835, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 24,
+                    "name": "Information Network Corporation",
+                    "color": "hsl(327.78831582622564, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 123,
+                        "name": "Revolution Health Systems, Inc.",
+                        "color": "hsl(328.8555517922118, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 25,
+                "name": "Ingenix, Inc.",
+                "color": "hsl(202.05580731572294, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 26,
+                    "name": "Aperture Credentialing Holdings, Inc.",
+                    "color": "hsl(272.28042079582536, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 124,
+                        "name": "Aperture Credentialing, Inc.",
+                        "color": "hsl(253.898333621029, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 27,
+                    "name": "Ingenix Pharmaceutical Services, Inc.",
+                    "color": "hsl(329.99636466679254, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 125,
+                        "name": "Ingenix International (Canada), Inc.",
+                        "color": "hsl(22.778404927122217, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 126,
+                        "name": "Ingenix Services, Inc.",
+                        "color": "hsl(65.30216926133598, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 127,
+                        "name": "Ingenix Pharmaceutical Services (Deutschland) GmbH",
+                        "color": "hsl(152.99622012502772, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 128,
+                        "name": "Ingenix International (Hong Kong) Limited",
+                        "color": "hsl(205.32326381097758, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 129,
+                        "name": "Ingenix Pharmaceutical Services d.o.o.",
+                        "color": "hsl(330.80169091884204, 100%, 50%)",
+                        "children": []
+                      },
+                      {
+                        "id": 28,
+                        "name": "Ingenix Pharmaceutical Services Holdings, Inc.",
+                        "color": "hsl(70.05660802695202, 100%, 50%)",
+                        "children": [
+                          {
+                            "id": 29,
+                            "name": "ClinPharm International Limited",
+                            "color": "hsl(149.95212172504966, 100%, 50%)",
+                            "children": [
+                              {
+                                "id": 30,
+                                "name": "Ingenix Pharmaceutical Services (UK) Limited",
+                                "color": "hsl(266.4804653555559, 100%, 50%)",
+                                "children": [
+                                  {
+                                    "id": 130,
+                                    "name": "Ingenix Pharmaceutical Services (Spain) SL",
+                                    "color": "hsl(343.9487659491989, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 131,
+                                    "name": "Ingenix Pharmaceutical Services (Australia) Pty Ltd",
+                                    "color": "hsl(194.2159552031884, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 132,
+                                    "name": "Ingenix International (Italy) S.r.l.",
+                                    "color": "hsl(268.8773670729825, 100%, 50%)",
+                                    "children": []
+                                  },
+                                  {
+                                    "id": 133,
+                                    "name": "Ingenix Pharmaceutical Services (France) SARL",
+                                    "color": "hsl(151.91200797723704, 100%, 50%)",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "id": 134,
+                            "name": "CT Management, Inc.",
+                            "color": "hsl(279.35692195101905, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 135,
+                            "name": "ICT (UK) Limited",
+                            "color": "hsl(41.9233009756053, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 136,
+                            "name": "Ingenix International (Netherlands) BV",
+                            "color": "hsl(21.864545271570847, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 137,
+                            "name": "Ingenix Pharmaceutical Services (Sweden) AB",
+                            "color": "hsl(263.8344668002799, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 138,
+                            "name": "Ingenix Pharmaceutical Services de Argentina S.R.L.",
+                            "color": "hsl(68.46978026747146, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 139,
+                            "name": "Ingenix Pharmaceutical Services, LLC",
+                            "color": "hsl(142.66866864900715, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 140,
+                            "name": "Ingenix International (Czech Republic), s.r.o.",
+                            "color": "hsl(321.55414694643457, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 141,
+                            "name": "Worldwide Clinical Trials, SL",
+                            "color": "hsl(165.6161908223548, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 142,
+                            "name": "Ingenix International (Hungary) Ltd.",
+                            "color": "hsl(276.1328744647735, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 143,
+                            "name": "Ingenix Pharmaceutical Services (RSA) Proprietary Limited",
+                            "color": "hsl(118.07268123946193, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 144,
+                            "name": "Ingenix International (Finland) Oy",
+                            "color": "hsl(281.5833395031338, 100%, 50%)",
+                            "children": []
+                          },
+                          {
+                            "id": 145,
+                            "name": "Ingenix International (UK) Limited",
+                            "color": "hsl(188.26910524700654, 100%, 50%)",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 146,
+                    "name": "Reden & Anders, Ltd.",
+                    "color": "hsl(75.21246548162948, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 147,
+                    "name": "Subrogation Advantage, Ltd.",
+                    "color": "hsl(32.38738008677096, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 148,
+                    "name": "GeoAccess, Inc.",
+                    "color": "hsl(4.7425802478905865, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 31,
+                    "name": "Ingenix Publishing, Inc.",
+                    "color": "hsl(356.3294038751992, 100%, 50%)",
+                    "children": [
+                      {
+                        "id": 149,
+                        "name": "Ingenix Health Intelligence, LLC",
+                        "color": "hsl(2.917899446178902, 100%, 50%)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 32,
+                "name": "UnitedHealthcare International Asia, LLC",
+                "color": "hsl(102.3854420648066, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 150,
+                    "name": "UnitedHealthcare International Malaysia Sdn. Bhd.",
+                    "color": "hsl(59.35215190410315, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 151,
+                    "name": "UnitedHealthcare Asia Limited",
+                    "color": "hsl(155.18978330623634, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 152,
+                "name": "Philam Care Health Systems, Inc.",
+                "color": "hsl(119.47323123803451, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 33,
+                "name": "AIG United HealthCare LLC",
+                "color": "hsl(280.9546990789489, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 153,
+                    "name": "AIA United HealthCare Limited",
+                    "color": "hsl(333.6789676956297, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 154,
+                "name": "H&W Indemnity, Ltd.",
+                "color": "hsl(345.79810549587813, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 155,
+                "name": "UHC International Holdings, Inc.",
+                "color": "hsl(301.1482918784896, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 156,
+                "name": "UHC International Services, Inc.",
+                "color": "hsl(132.06589906370633, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 157,
+                "name": "UnitedHealthcare International, Inc.",
+                "color": "hsl(326.28705267017574, 100%, 50%)",
+                "children": []
+              },
+              {
+                "id": 34,
+                "name": "United Healthcare International Mauritius Limited",
+                "color": "hsl(99.92563027778247, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 158,
+                    "name": "United Healthcare India (Private) Limited",
+                    "color": "hsl(307.619095519988, 100%, 50%)",
+                    "children": []
+                  },
+                  {
+                    "id": 159,
+                    "name": "Aspire Global Support Services Private Limited",
+                    "color": "hsl(236.30777306681102, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 35,
+                "name": "UnitedHealth Group Finance Company, Inc.",
+                "color": "hsl(285.1907752503412, 100%, 50%)",
+                "children": [
+                  {
+                    "id": 160,
+                    "name": "UnitedHealth Group International, LLC",
+                    "color": "hsl(290.3994515253463, 100%, 50%)",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

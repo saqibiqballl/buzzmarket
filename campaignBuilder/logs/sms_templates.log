@@ -1,0 +1,19 @@
+{
+  "2": {
+    "isPublished": true,
+    "dateAdded": "2025-09-16T18:25:52+00:00",
+    "dateModified": "2025-09-16T18:25:52+00:00",
+    "createdBy": 3,
+    "createdByUser": "Saqib Iqbal",
+    "modifiedBy": 3,
+    "modifiedByUser": "Saqib Iqbal",
+    "id": 2,
+    "name": "test",
+    "message": "test",
+    "language": "en",
+    "category": null,
+    "publishUp": null,
+    "publishDown": null,
+    "sentCount": 0
+  }
+}
